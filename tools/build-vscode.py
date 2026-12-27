@@ -27,7 +27,7 @@ wash, purple text and a purple 1px border. Its text can't change on hover,
 so hover only turns the wash fuchsia.
 
 Syntax is the editor schemes' four colors (see tools/scheme-colors.py):
-keywords fuchsia; numbers, constants, types and builtins purple; strings
+keywords purple; numbers, constants, types and builtins cyan; strings
 yellow; comments muted italic; everything else ink. Bracket-pair colors are
 all ink, so the matching bracket is the only one that lights up. Diffs are
 green and red text on a green and red row tint. The integrated terminal's
@@ -49,6 +49,7 @@ OUT = ROOT / "vscode"
 
 def vscode_palette(variant):
     p = {k: c for k, c in tokens.palette(variant).items()}
+    p["cyan"] = tokens.flat(variant)["cyan"]
     # Row tints in the diff editor: the diff-*-bg tints' own colors, which on
     # dark are not quite the text colors.
     p["add-tint"] = tokens.tint(variant, "diff-add-bg")[0]
@@ -849,17 +850,17 @@ def colors(variant, p):
         "charts.orange": string,
         "charts.green": add,
         "charts.purple": purple,
-        "symbolIcon.classForeground": purple,
-        "symbolIcon.constantForeground": purple,
-        "symbolIcon.enumeratorForeground": purple,
-        "symbolIcon.enumeratorMemberForeground": purple,
-        "symbolIcon.interfaceForeground": purple,
-        "symbolIcon.structForeground": purple,
-        "symbolIcon.typeParameterForeground": purple,
-        "symbolIcon.numberForeground": purple,
-        "symbolIcon.booleanForeground": purple,
+        "symbolIcon.classForeground": p["cyan"],
+        "symbolIcon.constantForeground": p["cyan"],
+        "symbolIcon.enumeratorForeground": p["cyan"],
+        "symbolIcon.enumeratorMemberForeground": p["cyan"],
+        "symbolIcon.interfaceForeground": p["cyan"],
+        "symbolIcon.structForeground": p["cyan"],
+        "symbolIcon.typeParameterForeground": p["cyan"],
+        "symbolIcon.numberForeground": p["cyan"],
+        "symbolIcon.booleanForeground": p["cyan"],
         "symbolIcon.stringForeground": string,
-        "symbolIcon.keywordForeground": pink,
+        "symbolIcon.keywordForeground": purple,
         "symbolIcon.functionForeground": ink,
         "symbolIcon.methodForeground": ink,
         "symbolIcon.constructorForeground": ink,
@@ -873,11 +874,11 @@ def colors(variant, p):
         "symbolIcon.folderForeground": muted,
         "symbolIcon.snippetForeground": muted,
         "symbolIcon.textForeground": muted,
-        "symbolIcon.unitForeground": purple,
-        "symbolIcon.colorForeground": purple,
+        "symbolIcon.unitForeground": p["cyan"],
+        "symbolIcon.colorForeground": p["cyan"],
         "symbolIcon.eventForeground": ink,
-        "symbolIcon.keyForeground": purple,
-        "symbolIcon.nullForeground": purple,
+        "symbolIcon.keyForeground": p["cyan"],
+        "symbolIcon.nullForeground": p["cyan"],
         "symbolIcon.objectForeground": ink,
         "symbolIcon.arrayForeground": ink,
         "symbolIcon.operatorForeground": ink,
@@ -887,7 +888,7 @@ def colors(variant, p):
 
 
 def token_colors(p):
-    pink, purple, string = p["pink"], p["purple"], p["string"]
+    purple, cyan, string = p["purple"], p["cyan"], p["string"]
     ink, muted = p["ink"], p["muted"]
 
     def rule(name, scopes, fg=None, style=None):
@@ -911,7 +912,7 @@ def token_colors(p):
                                   "comment punctuation.definition.block.tag",
                                   "comment punctuation.definition.tag"], purple, "italic"),
         rule("Keywords", ["keyword", "storage.type", "storage.modifier",
-                          "keyword.control", "keyword.other"], pink),
+                          "keyword.control", "keyword.other"], purple),
         rule("Operators and punctuation", ["keyword.operator"], ink),
         rule("Word operators", ["keyword.operator.new", "keyword.operator.expression",
                                 "keyword.operator.logical.python", "keyword.operator.word",
@@ -920,14 +921,14 @@ def token_colors(p):
                                 "keyword.operator.instanceof", "keyword.operator.delete",
                                 "keyword.operator.and", "keyword.operator.or",
                                 "keyword.operator.not", "keyword.operator.in",
-                                "keyword.operator.is", "keyword.operator.of"], pink),
+                                "keyword.operator.is", "keyword.operator.of"], purple),
         rule("Decorators, macros, preprocessor", [
             "meta.decorator", "punctuation.decorator", "entity.name.function.decorator",
             "meta.function.decorator", "entity.name.function.macro",
             "support.function.macro", "entity.name.function.preprocessor",
             "meta.preprocessor", "punctuation.definition.directive",
-            "meta.attribute.rust", "punctuation.definition.attribute"], pink),
-        rule("Tags", ["entity.name.tag"], pink),
+            "meta.attribute.rust", "punctuation.definition.attribute"], purple),
+        rule("Tags", ["entity.name.tag"], purple),
         rule("Numbers, constants, escapes", [
             "constant", "constant.numeric", "constant.language",
             "constant.character", "constant.character.escape", "constant.other",
@@ -935,7 +936,7 @@ def token_colors(p):
             "constant.character.format.placeholder", "variable.language",
             "variable.parameter.function.language.special",
             "punctuation.definition.template-expression",
-            "string.regexp constant.character", "constant.other.placeholder"], purple),
+            "string.regexp constant.character", "constant.other.placeholder"], cyan),
         rule("Types and builtins", [
             "entity.name.type", "entity.name.class", "entity.name.namespace",
             "entity.name.enum", "entity.name.interface", "entity.name.struct",
@@ -944,19 +945,19 @@ def token_colors(p):
             "storage.type.numeric", "storage.type.boolean", "storage.type.string",
             "storage.type.char", "storage.type.java", "entity.name.type.lifetime",
             "storage.modifier.lifetime", "support.variable",
-            "support.type.primitive", "support.type.builtin"], purple),
+            "support.type.primitive", "support.type.builtin"], cyan),
         rule("Attributes and keys", [
             "entity.other.attribute-name", "support.type.property-name",
             "meta.object-literal.key", "entity.name.tag.yaml",
             "support.type.property-name.json", "support.type.property-name.css",
-            "support.type.vendored.property-name"], purple),
+            "support.type.vendored.property-name"], cyan),
         rule("Variables with a sigil", [
             "variable.other.php", "variable.other.normal.shell",
             "variable.other.special.shell", "variable.other.positional.shell",
             "variable.other.bracket.shell",
             "punctuation.definition.variable", "variable.other.readwrite.instance.ruby",
             "variable.other.global.perl", "variable.other.readwrite.global.perl",
-            "variable.other.predefined.perl"], purple),
+            "variable.other.predefined.perl"], cyan),
         rule("Strings", ["string", "punctuation.definition.string",
                          "string.quoted", "string.template", "string.unquoted",
                          "markup.inline.raw.string", "storage.type.string.python",
@@ -1000,34 +1001,34 @@ def token_colors(p):
 
 
 def semantic_colors(p):
-    pink, purple, string, ink, muted = p["pink"], p["purple"], p["string"], p["ink"], p["muted"]
+    purple, cyan, string, ink, muted = p["purple"], p["cyan"], p["string"], p["ink"], p["muted"]
     return {
-        "keyword": pink,
-        "modifier": pink,
-        "decorator": pink,
-        "macro": pink,
+        "keyword": purple,
+        "modifier": purple,
+        "decorator": purple,
+        "macro": purple,
         "comment": {"foreground": muted, "italic": True},
         "string": string,
         "regexp": string,
-        "number": purple,
-        "enumMember": purple,
-        "type": purple,
-        "class": purple,
-        "interface": purple,
-        "enum": purple,
-        "struct": purple,
-        "typeParameter": purple,
-        "typeAlias": purple,
-        "builtinType": purple,
-        "boolean": purple,
-        "selfKeyword": purple,
-        "lifetime": purple,
+        "number": cyan,
+        "enumMember": cyan,
+        "type": cyan,
+        "class": cyan,
+        "interface": cyan,
+        "enum": cyan,
+        "struct": cyan,
+        "typeParameter": cyan,
+        "typeAlias": cyan,
+        "builtinType": cyan,
+        "boolean": cyan,
+        "selfKeyword": cyan,
+        "lifetime": cyan,
         # Builtins: global functions, objects and classes. Methods of builtin
         # types (.map, .slice) stay ink, as a scheme without types sees them.
-        "function.defaultLibrary": purple,
-        "variable.defaultLibrary": purple,
-        "class.defaultLibrary": purple,
-        "namespace.defaultLibrary": purple,
+        "function.defaultLibrary": cyan,
+        "variable.defaultLibrary": cyan,
+        "class.defaultLibrary": cyan,
+        "namespace.defaultLibrary": cyan,
         "namespace": ink,
         "function": ink,
         "method": ink,

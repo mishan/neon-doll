@@ -9,11 +9,11 @@ background=light` switches to Neon Doll Light. With 'termguicolors' it uses
 the exact colors; without, it names the 16 terminal colors and follows the
 terminal's Neon Doll scheme, like the ls and git colors. The one thing the
 16 colors can't say is fuchsia, which the terminal palette leaves out; there
-keywords and the cursor's line number fall back to the lighter purple. (Not
+the cursor's line number falls back to the lighter purple. (Not
 reverse video: with 'termguicolors' Vim applies the cterm attributes too.)
 
 The colors are tokens.toml's, flattened as for the GtkSourceView schemes
-(tools/tokens.py), so vim matches Text Editor and the other editors: fuchsia keywords, purple numbers,
+(tools/tokens.py), so vim matches Text Editor and the other editors: purple keywords, cyan numbers,
 constants and types, yellow strings, muted italic comments; fuchsia for
 position (the cursor's line number, the matching bracket, the current search
 match, the selected menu item, the current tab).
@@ -91,19 +91,19 @@ GROUPS = {
     "DiffText":     ("string", "change-bg", 3, NONE, "underline"),
     # Syntax
     "Comment":      ("muted", NONE, 8, NONE, "italic"),
-    "Constant":     ("purple", NONE, 5, NONE, ""),
+    "Constant":     ("cyan", NONE, 6, NONE, ""),
     "String":       ("string", NONE, 3, NONE, ""),
     "Character":    ("string", NONE, 3, NONE, ""),
-    "Number":       ("purple", NONE, 5, NONE, ""),
-    "Boolean":      ("purple", NONE, 5, NONE, ""),
-    "Float":        ("purple", NONE, 5, NONE, ""),
+    "Number":       ("cyan", NONE, 6, NONE, ""),
+    "Boolean":      ("cyan", NONE, 6, NONE, ""),
+    "Float":        ("cyan", NONE, 6, NONE, ""),
     "Identifier":   ("ink", NONE, NONE, NONE, ""),
     "Function":     ("ink", NONE, NONE, NONE, ""),
-    "Statement":    ("pink", NONE, 13, NONE, ""),
+    "Statement":    ("purple", NONE, 5, NONE, ""),
     "Operator":     ("ink", NONE, NONE, NONE, ""),
-    "PreProc":      ("pink", NONE, 13, NONE, ""),
-    "Type":         ("purple", NONE, 5, NONE, ""),
-    "Special":      ("purple", NONE, 5, NONE, ""),
+    "PreProc":      ("purple", NONE, 5, NONE, ""),
+    "Type":         ("cyan", NONE, 6, NONE, ""),
+    "Special":      ("cyan", NONE, 6, NONE, ""),
     "Delimiter":    ("ink", NONE, NONE, NONE, ""),
     "Underlined":   ("purple", NONE, 5, NONE, "underline"),
     "Ignore":       ("dimmest", NONE, 8, NONE, ""),

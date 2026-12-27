@@ -13,24 +13,24 @@
             "selected-text-color": "#1a1522"
         },
         "Keyword": {
-            "text-color": "#b80061",
-            "selected-text-color": "#b80061"
+            "text-color": "#6a3fd0",
+            "selected-text-color": "#6a3fd0"
         },
         "ControlFlow": {
-            "text-color": "#b80061",
-            "selected-text-color": "#b80061"
+            "text-color": "#6a3fd0",
+            "selected-text-color": "#6a3fd0"
         },
         "Preprocessor": {
-            "text-color": "#b80061",
-            "selected-text-color": "#b80061"
+            "text-color": "#6a3fd0",
+            "selected-text-color": "#6a3fd0"
         },
         "Import": {
-            "text-color": "#b80061",
-            "selected-text-color": "#b80061"
+            "text-color": "#6a3fd0",
+            "selected-text-color": "#6a3fd0"
         },
         "Attribute": {
-            "text-color": "#b80061",
-            "selected-text-color": "#b80061"
+            "text-color": "#6a3fd0",
+            "selected-text-color": "#6a3fd0"
         },
         "Function": {
             "text-color": "#1a1522",
@@ -45,40 +45,40 @@
             "selected-text-color": "#1a1522"
         },
         "Variable": {
-            "text-color": "#6a3fd0",
-            "selected-text-color": "#6a3fd0"
+            "text-color": "#1d6a76",
+            "selected-text-color": "#1d6a76"
         },
         "BuiltIn": {
-            "text-color": "#6a3fd0",
-            "selected-text-color": "#6a3fd0"
+            "text-color": "#1d6a76",
+            "selected-text-color": "#1d6a76"
         },
         "Extension": {
-            "text-color": "#6a3fd0",
-            "selected-text-color": "#6a3fd0"
+            "text-color": "#1d6a76",
+            "selected-text-color": "#1d6a76"
         },
         "DataType": {
-            "text-color": "#6a3fd0",
-            "selected-text-color": "#6a3fd0"
+            "text-color": "#1d6a76",
+            "selected-text-color": "#1d6a76"
         },
         "DecVal": {
-            "text-color": "#6a3fd0",
-            "selected-text-color": "#6a3fd0"
+            "text-color": "#1d6a76",
+            "selected-text-color": "#1d6a76"
         },
         "BaseN": {
-            "text-color": "#6a3fd0",
-            "selected-text-color": "#6a3fd0"
+            "text-color": "#1d6a76",
+            "selected-text-color": "#1d6a76"
         },
         "Float": {
-            "text-color": "#6a3fd0",
-            "selected-text-color": "#6a3fd0"
+            "text-color": "#1d6a76",
+            "selected-text-color": "#1d6a76"
         },
         "Constant": {
-            "text-color": "#6a3fd0",
-            "selected-text-color": "#6a3fd0"
+            "text-color": "#1d6a76",
+            "selected-text-color": "#1d6a76"
         },
         "SpecialChar": {
-            "text-color": "#6a3fd0",
-            "selected-text-color": "#6a3fd0"
+            "text-color": "#1d6a76",
+            "selected-text-color": "#1d6a76"
         },
         "Char": {
             "text-color": "#8a6100",

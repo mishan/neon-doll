@@ -725,17 +725,17 @@
     "charts.orange": "#e5c07b",
     "charts.green": "#7ee787",
     "charts.purple": "#b48cff",
-    "symbolIcon.classForeground": "#b48cff",
-    "symbolIcon.constantForeground": "#b48cff",
-    "symbolIcon.enumeratorForeground": "#b48cff",
-    "symbolIcon.enumeratorMemberForeground": "#b48cff",
-    "symbolIcon.interfaceForeground": "#b48cff",
-    "symbolIcon.structForeground": "#b48cff",
-    "symbolIcon.typeParameterForeground": "#b48cff",
-    "symbolIcon.numberForeground": "#b48cff",
-    "symbolIcon.booleanForeground": "#b48cff",
+    "symbolIcon.classForeground": "#7ed9e7",
+    "symbolIcon.constantForeground": "#7ed9e7",
+    "symbolIcon.enumeratorForeground": "#7ed9e7",
+    "symbolIcon.enumeratorMemberForeground": "#7ed9e7",
+    "symbolIcon.interfaceForeground": "#7ed9e7",
+    "symbolIcon.structForeground": "#7ed9e7",
+    "symbolIcon.typeParameterForeground": "#7ed9e7",
+    "symbolIcon.numberForeground": "#7ed9e7",
+    "symbolIcon.booleanForeground": "#7ed9e7",
     "symbolIcon.stringForeground": "#e5c07b",
-    "symbolIcon.keywordForeground": "#ff2d95",
+    "symbolIcon.keywordForeground": "#b48cff",
     "symbolIcon.functionForeground": "#ebe6f0",
     "symbolIcon.methodForeground": "#ebe6f0",
     "symbolIcon.constructorForeground": "#ebe6f0",
@@ -749,11 +749,11 @@
     "symbolIcon.folderForeground": "#9c93ab",
     "symbolIcon.snippetForeground": "#9c93ab",
     "symbolIcon.textForeground": "#9c93ab",
-    "symbolIcon.unitForeground": "#b48cff",
-    "symbolIcon.colorForeground": "#b48cff",
+    "symbolIcon.unitForeground": "#7ed9e7",
+    "symbolIcon.colorForeground": "#7ed9e7",
     "symbolIcon.eventForeground": "#ebe6f0",
-    "symbolIcon.keyForeground": "#b48cff",
-    "symbolIcon.nullForeground": "#b48cff",
+    "symbolIcon.keyForeground": "#7ed9e7",
+    "symbolIcon.nullForeground": "#7ed9e7",
     "symbolIcon.objectForeground": "#ebe6f0",
     "symbolIcon.arrayForeground": "#ebe6f0",
     "symbolIcon.operatorForeground": "#ebe6f0",
@@ -811,7 +811,7 @@
         "keyword.other"
       ],
       "settings": {
-        "foreground": "#ff2d95"
+        "foreground": "#b48cff"
       }
     },
     {
@@ -844,7 +844,7 @@
         "keyword.operator.of"
       ],
       "settings": {
-        "foreground": "#ff2d95"
+        "foreground": "#b48cff"
       }
     },
     {
@@ -863,7 +863,7 @@
         "punctuation.definition.attribute"
       ],
       "settings": {
-        "foreground": "#ff2d95"
+        "foreground": "#b48cff"
       }
     },
     {
@@ -872,7 +872,7 @@
         "entity.name.tag"
       ],
       "settings": {
-        "foreground": "#ff2d95"
+        "foreground": "#b48cff"
       }
     },
     {
@@ -894,7 +894,7 @@
         "constant.other.placeholder"
       ],
       "settings": {
-        "foreground": "#b48cff"
+        "foreground": "#7ed9e7"
       }
     },
     {
@@ -924,7 +924,7 @@
         "support.type.builtin"
       ],
       "settings": {
-        "foreground": "#b48cff"
+        "foreground": "#7ed9e7"
       }
     },
     {
@@ -939,7 +939,7 @@
         "support.type.vendored.property-name"
       ],
       "settings": {
-        "foreground": "#b48cff"
+        "foreground": "#7ed9e7"
       }
     },
     {
@@ -957,7 +957,7 @@
         "variable.other.predefined.perl"
       ],
       "settings": {
-        "foreground": "#b48cff"
+        "foreground": "#7ed9e7"
       }
     },
     {
@@ -1186,33 +1186,33 @@
     }
   ],
   "semanticTokenColors": {
-    "keyword": "#ff2d95",
-    "modifier": "#ff2d95",
-    "decorator": "#ff2d95",
-    "macro": "#ff2d95",
+    "keyword": "#b48cff",
+    "modifier": "#b48cff",
+    "decorator": "#b48cff",
+    "macro": "#b48cff",
     "comment": {
       "foreground": "#9c93ab",
       "italic": true
     },
     "string": "#e5c07b",
     "regexp": "#e5c07b",
-    "number": "#b48cff",
-    "enumMember": "#b48cff",
-    "type": "#b48cff",
-    "class": "#b48cff",
-    "interface": "#b48cff",
-    "enum": "#b48cff",
-    "struct": "#b48cff",
-    "typeParameter": "#b48cff",
-    "typeAlias": "#b48cff",
-    "builtinType": "#b48cff",
-    "boolean": "#b48cff",
-    "selfKeyword": "#b48cff",
-    "lifetime": "#b48cff",
-    "function.defaultLibrary": "#b48cff",
-    "variable.defaultLibrary": "#b48cff",
-    "class.defaultLibrary": "#b48cff",
-    "namespace.defaultLibrary": "#b48cff",
+    "number": "#7ed9e7",
+    "enumMember": "#7ed9e7",
+    "type": "#7ed9e7",
+    "class": "#7ed9e7",
+    "interface": "#7ed9e7",
+    "enum": "#7ed9e7",
+    "struct": "#7ed9e7",
+    "typeParameter": "#7ed9e7",
+    "typeAlias": "#7ed9e7",
+    "builtinType": "#7ed9e7",
+    "boolean": "#7ed9e7",
+    "selfKeyword": "#7ed9e7",
+    "lifetime": "#7ed9e7",
+    "function.defaultLibrary": "#7ed9e7",
+    "variable.defaultLibrary": "#7ed9e7",
+    "class.defaultLibrary": "#7ed9e7",
+    "namespace.defaultLibrary": "#7ed9e7",
     "namespace": "#ebe6f0",
     "function": "#ebe6f0",
     "method": "#ebe6f0",

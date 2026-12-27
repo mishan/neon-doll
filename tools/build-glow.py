@@ -12,7 +12,7 @@ makes too).
 Everything outside code blocks names the 16 terminal colors, like the ls and
 git colors, so it follows the terminal scheme. Code blocks can't: glamour hands
 them to chroma, which takes hex only. So there are two files, differing only
-in their code colors, which match the editor schemes: fuchsia keywords, purple
+in their code colors, which match the editor schemes: purple keywords, cyan
 numbers, yellow strings, muted italic comments.
 """
 
@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "glow"
 
 PALETTES = {
-    v: {k: tokens.palette(v)[k] for k in ("ink", "muted", "pink", "purple", "string", "add", "del")}
+    v: {k: tokens.flat(v)[k] for k in ("ink", "muted", "purple", "cyan", "string", "add", "del")}
     for v in tokens.VARIANTS
 }
 
@@ -74,28 +74,28 @@ def chroma(p):
         "text": c(p["ink"]),
         "error": c(p["del"]),
         "comment": c(p["muted"], italic=True),
-        "comment_preproc": c(p["pink"]),
-        "keyword": c(p["pink"]),
-        "keyword_reserved": c(p["pink"]),
-        "keyword_namespace": c(p["pink"]),
-        "keyword_type": c(p["purple"]),
+        "comment_preproc": c(p["purple"]),
+        "keyword": c(p["purple"]),
+        "keyword_reserved": c(p["purple"]),
+        "keyword_namespace": c(p["purple"]),
+        "keyword_type": c(p["cyan"]),
         "operator": c(p["ink"]),
         "punctuation": c(p["ink"]),
         "name": c(p["ink"]),
-        "name_builtin": c(p["purple"]),
-        "name_tag": c(p["pink"]),
+        "name_builtin": c(p["cyan"]),
+        "name_tag": c(p["purple"]),
         "name_attribute": c(p["string"]),
         "name_class": c(p["ink"]),
-        "name_constant": c(p["purple"]),
-        "name_decorator": c(p["pink"]),
+        "name_constant": c(p["cyan"]),
+        "name_decorator": c(p["purple"]),
         "name_exception": c(p["del"]),
         "name_function": c(p["ink"]),
         "name_other": c(p["ink"]),
         "literal": c(p["ink"]),
-        "literal_number": c(p["purple"]),
+        "literal_number": c(p["cyan"]),
         "literal_date": c(p["string"]),
         "literal_string": c(p["string"]),
-        "literal_string_escape": c(p["purple"]),
+        "literal_string_escape": c(p["cyan"]),
         "generic_deleted": c(p["del"]),
         "generic_emph": {"italic": True},
         "generic_inserted": c(p["add"]),

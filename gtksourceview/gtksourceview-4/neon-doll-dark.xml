@@ -14,16 +14,16 @@
   code-block field; that field (wash) becomes the current line instead.
 
   Four syntax colors and no more. Every extra class folds onto one of them:
-    pink    keywords, statements, preprocessor, tags, attributes and macros
-    purple  numbers, constants, booleans, types, builtins, escapes,
-            variables with a sigil ($var), link text
+    purple  keywords, statements, preprocessor, tags, attributes and macros
+    cyan    numbers, constants, booleans, types, builtins, escapes,
+            variables with a sigil ($var)
     string  strings and characters
     muted   comments (italic), doc comments, shebangs
     ink     identifiers, functions, operators: everything else
-  Fuchsia is also position: the cursor, the current line number, the matching
+  Fuchsia is only position: the cursor, the current line number, the matching
   bracket and the selection (which is where the search match under the cursor
-  lands). Purple is the resting state: other search matches, the secondary
-  cursor, links. Diff rows carry both a text color and a full-width tint.
+  lands). Outside code, purple is the resting state: other search matches, the
+  secondary cursor, links. Diff rows carry both a text color and a full-width tint.
 -->
 <style-scheme id="neon-doll-dark" name="Neon Doll Dark" version="1.0">
   <author>Misha Nasledov</author>
@@ -37,6 +37,7 @@
   <color name="dimmest"      value="#6f6880"/>
   <color name="pink"         value="#ff2d95"/>
   <color name="purple"       value="#b48cff"/>
+  <color name="cyan"         value="#7ed9e7"/>
   <color name="string"       value="#e5c07b"/>
   <color name="add"          value="#7ee787"/>
   <color name="del"          value="#ff7b72"/>
@@ -77,26 +78,26 @@
   <style name="def:doc-comment-element"  foreground="purple" italic="true"/>
 
   <!-- Constants -->
-  <style name="def:constant"             foreground="purple"/>
-  <style name="def:special-constant"     foreground="purple"/>
-  <style name="def:boolean"              foreground="purple"/>
-  <style name="def:number"               foreground="purple"/>
-  <style name="def:decimal"              foreground="purple"/>
-  <style name="def:base-n-integer"       foreground="purple"/>
-  <style name="def:floating-point"       foreground="purple"/>
-  <style name="def:complex"              foreground="purple"/>
+  <style name="def:constant"             foreground="cyan"/>
+  <style name="def:special-constant"     foreground="cyan"/>
+  <style name="def:boolean"              foreground="cyan"/>
+  <style name="def:number"               foreground="cyan"/>
+  <style name="def:decimal"              foreground="cyan"/>
+  <style name="def:base-n-integer"       foreground="cyan"/>
+  <style name="def:floating-point"       foreground="cyan"/>
+  <style name="def:complex"              foreground="cyan"/>
   <style name="def:character"            foreground="string"/>
   <style name="def:string"               foreground="string"/>
-  <style name="def:special-char"         foreground="purple"/>
+  <style name="def:special-char"         foreground="cyan"/>
 
   <!-- Code -->
-  <style name="def:keyword"              foreground="pink"/>
-  <style name="def:statement"            foreground="pink"/>
-  <style name="def:preprocessor"         foreground="pink"/>
-  <style name="def:type"                 foreground="purple"/>
+  <style name="def:keyword"              foreground="purple"/>
+  <style name="def:statement"            foreground="purple"/>
+  <style name="def:preprocessor"         foreground="purple"/>
+  <style name="def:type"                 foreground="cyan"/>
   <style name="def:identifier"           foreground="ink"/>
   <style name="def:function"             foreground="ink"/>
-  <style name="def:builtin"              foreground="purple"/>
+  <style name="def:builtin"              foreground="cyan"/>
   <style name="def:operator"             foreground="ink"/>
 
   <!-- Diagnostics -->
@@ -128,26 +129,26 @@
   <style name="diff:diff-file"           foreground="muted"/>
   <style name="diff:special-case"        foreground="muted"/>
 
-  <!-- A variable with a sigil is purple, as $slot is on the site. -->
-  <style name="php:variable"             foreground="purple"/>
-  <style name="sh:variable"              foreground="purple"/>
-  <style name="perl:variable"            foreground="purple"/>
-  <style name="ruby:instance-variable"   foreground="purple"/>
+  <!-- A variable with a sigil is cyan, like a value. -->
+  <style name="php:variable"             foreground="cyan"/>
+  <style name="sh:variable"              foreground="cyan"/>
+  <style name="perl:variable"            foreground="cyan"/>
+  <style name="ruby:instance-variable"   foreground="cyan"/>
 
   <!-- Markup tags are keywords; attributes are keys. -->
-  <style name="xml:element-name"         foreground="pink"/>
-  <style name="xml:attribute-name"       foreground="purple"/>
+  <style name="xml:element-name"         foreground="purple"/>
+  <style name="xml:attribute-name"       foreground="cyan"/>
   <style name="xml:attribute-value"      foreground="string"/>
-  <style name="xml:namespace"            foreground="purple"/>
-  <style name="xml:processing-instruction" foreground="pink"/>
-  <style name="css:property-name"        foreground="purple"/>
-  <style name="css:vendor-specific"      foreground="purple"/>
+  <style name="xml:namespace"            foreground="cyan"/>
+  <style name="xml:processing-instruction" foreground="purple"/>
+  <style name="css:property-name"        foreground="cyan"/>
+  <style name="css:vendor-specific"      foreground="cyan"/>
 
   <!-- Language odds and ends, folded onto the four. -->
-  <style name="c:printf"                 foreground="purple"/>
-  <style name="rust:macro"               foreground="pink"/>
-  <style name="rust:attribute"           foreground="pink"/>
-  <style name="rust:lifetime"            foreground="purple"/>
-  <style name="python:decorator"         foreground="pink"/>
-  <style name="json:keyname"             foreground="purple"/>
+  <style name="c:printf"                 foreground="cyan"/>
+  <style name="rust:macro"               foreground="purple"/>
+  <style name="rust:attribute"           foreground="purple"/>
+  <style name="rust:lifetime"            foreground="cyan"/>
+  <style name="python:decorator"         foreground="purple"/>
+  <style name="json:keyname"             foreground="cyan"/>
 </style-scheme>

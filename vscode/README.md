@@ -14,8 +14,8 @@ a desktop theme for GNOME and the tools around it.
 
 ## Syntax
 
-Four colors and no more: keywords fuchsia; numbers, constants, types and
-builtins purple; strings yellow; comments muted and italic; everything else
+Four colors and no more: keywords purple; numbers, constants, types and
+builtins cyan; strings yellow; comments muted and italic; everything else
 ink. Bracket pairs stay ink, so only the matching one lights up. Diffs are
 green and red on a tinted row, and the terminal takes the Neon Doll terminal
 colors, which leave fuchsia out: it's the cursor.
