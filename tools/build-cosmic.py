@@ -125,7 +125,7 @@ def theme(variant):
     frosted: Medium,
     gaps: (0, 8),
     active_hint: 2,
-    window_hint: Some({c(p["pink"])}),
+    window_hint: Some({c(p["pink-fill"])}),
     frosted_windows: false,
     frosted_system_interface: false,
     frosted_panel: false,

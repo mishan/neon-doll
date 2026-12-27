@@ -13,6 +13,7 @@
    muted         #9c93ab                    labels, metadata
    dimmest       #6f6880                    disabled
    pink          #ff2d95                    position: current, focused, checked
+   pink-fill     #ff2d95                    the same, as a shape: rails, rings, bars
    purple        #b48cff                    links and the default action
    string        #e5c07b                    warning
    add           #7ee787                    success

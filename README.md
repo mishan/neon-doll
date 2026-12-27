@@ -85,7 +85,8 @@ Every other app, in both variants, and the cursors are in the
 
 Light keeps the roles but not the values: the dark fuchsia `#ff2d95` and
 purple `#b48cff` are too faint on paper, so light uses `#b80061` and `#6a3fd0`,
-both above 4.5:1 on its panels.
+both above 4.5:1 on its panels. Fuchsia as a shape, a rail or a switch or the
+cursor, needs only 3:1, so there it is a brighter `#d6007a`.
 
 ## Working on it
 

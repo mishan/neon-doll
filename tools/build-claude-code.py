@@ -59,7 +59,7 @@ def overrides(variant):
         "autoAccept": f["pink"],
         "autoAcceptShimmer": shimmer(f["pink"]),
         "skill": f["purple"],
-        "bashBorder": f["pink"],
+        "bashBorder": f["pink-fill"],
         "ide": f["purple"],
         "fastMode": f["string"],
         "fastModeShimmer": shimmer(f["string"]),
@@ -75,14 +75,14 @@ def overrides(variant):
         "memoryBackgroundColor": f["panel"],
         "selectionBg": f["select"],
         "composerSidebarBackground": f["panel"],
-        "rate_limit_fill": f["pink"],
+        "rate_limit_fill": f["pink-fill"],
         "rate_limit_empty": f["line"],
         "briefLabelYou": f["purple"],
         "briefLabelClaude": f["pink"],
         # Not in the docs' list, but in /theme's editor: the mascot on the
         # welcome screen (its eyes dark in both, as Claude Code's own themes
         # draw them), and the spinner while Claude Code works on its own.
-        "clawd_body": f["pink"],
+        "clawd_body": f["pink-fill"],
         "clawd_background": min(f["bg"], f["ink"], key=tokens.luminance),
         "claudeBlue_FOR_SYSTEM_SPINNER": f["purple"],
         "claudeBlueShimmer_FOR_SYSTEM_SPINNER": shimmer(f["purple"]),

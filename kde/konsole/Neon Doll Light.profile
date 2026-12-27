@@ -5,7 +5,7 @@
 ColorScheme=NeonDollLight
 
 [Cursor Options]
-CustomCursorColor=184,0,97
+CustomCursorColor=214,0,122
 CustomCursorTextColor=247,244,250
 UseCustomCursorColor=true
 

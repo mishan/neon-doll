@@ -13,13 +13,14 @@
 
 [dark]
 bg      = "#0f0d14"
-panel   = "#1c1826"   # as far from bg as in light; the site's is nearer
+panel   = "#1c1826"   # as far from bg as in light
 line    = "#2a2438"
 edge    = "#6f6880"   # a control's edge, e.g. a text field: 3:1 on bg and panel
 ink     = "#ebe6f0"
 muted   = "#9c93ab"
 dimmest = "#6f6880"
 pink    = "#ff2d95"
+pink-fill = "#ff2d95"
 purple  = "#b48cff"
 
 code-string = "#e5c07b"
@@ -70,6 +71,10 @@ ink     = "#1a1522"
 muted   = "#5f5670"   # 5.7:1 on panel
 dimmest = "#8d84a0"   # inert only, never text you need
 pink    = "#b80061"   # 4.7:1 on its own wash over panel
+# Fuchsia as a shape: a rail, a ring, a bar, the cursor. It needs only 3:1, so
+# it can be brighter than fuchsia text; the page on it, a check or the letter
+# under the cursor, still has 4.5:1.
+pink-fill = "#d6007a"   # 4.2:1 on panel
 purple  = "#6a3fd0"   # 5.4:1 on panel
 
 code-string = "#8a6100"

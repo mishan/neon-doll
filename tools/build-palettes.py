@@ -22,12 +22,12 @@ from pathlib import Path
 import tokens
 
 ROOT = Path(__file__).resolve().parent.parent
-CORE = ("bg", "panel", "line", "edge", "ink", "muted", "dimmest", "pink", "purple",
-        "code-string", "diff-add", "diff-del")
+CORE = ("bg", "panel", "line", "edge", "ink", "muted", "dimmest", "pink", "pink-fill",
+        "purple", "code-string", "diff-add", "diff-del")
 
 # Plain GTK 4 apps (no libadwaita) and GTK 3 read these by name.
 NAMED = [
-    ("accent_bg_color", "pink"), ("accent_fg_color", "bg"), ("accent_color", "pink"),
+    ("accent_bg_color", "pink-fill"), ("accent_fg_color", "bg"), ("accent_color", "pink"),
     ("destructive_bg_color", "diff-del"), ("destructive_fg_color", "bg"),
     ("destructive_color", "diff-del"), ("success_color", "diff-add"),
     ("warning_color", "code-string"), ("error_color", "diff-del"),
@@ -115,8 +115,8 @@ def gtk3(variant):
 
 
 ANSI_NAMES = ("black", "red", "green", "yellow", "blue", "magenta", "cyan", "white")
-ELISP_KEYS = ("bg", "panel", "line", "ink", "muted", "dimmest", "pink", "purple",
-              "string", "add", "del", "wash", "wash-strong", "grid", "press",
+ELISP_KEYS = ("bg", "panel", "line", "ink", "muted", "dimmest", "pink", "pink-fill",
+              "purple", "string", "add", "del", "wash", "wash-strong", "grid", "press",
               "select", "wash-pink", "edge-purple", "ul-purple", "add-bg",
               "del-bg", "add-bg-hl", "del-bg-hl", "add-refine", "del-refine",
               "change-bg", "bright-red", "bright-green")

@@ -523,7 +523,7 @@ font.bold {
   min-width: 260px;
   width: 260px;
   background-color: var(--nd-panel);
-  color: var(--nd-pink);
+  color: var(--nd-pink-fill);
   box-shadow: 3px 3px 5px transparent;
   border-radius: 0.3rem;
   z-index: 250;
@@ -690,7 +690,7 @@ fieldset.image-attachment img {
   height: 7rem;
   color: var(--nd-line);
   border: 1rem solid;
-  border-color: currentColor var(--nd-pink) currentColor currentColor;
+  border-color: currentColor var(--nd-pink-fill) currentColor currentColor;
 }
 .footer.toolbar + .iframe-loader {
   top: 58px;
@@ -745,7 +745,7 @@ fieldset.image-attachment img {
 }
 .quota-widget .value {
   display: block;
-  background-color: var(--nd-pink);
+  background-color: var(--nd-pink-fill);
   height: 1rem;
   opacity: 0.75;
 }
@@ -1603,10 +1603,10 @@ html.touch .btn:focus {
 .ui-datepicker .ui-state-highlight,
 .ui-datepicker.ui-widget-content .ui-state-highlight {
   background: var(--nd-wash-pink);
-  color: var(--nd-pink);
+  color: var(--nd-pink-fill);
 }
 .ui-datepicker a.ui-state-active {
-  background: var(--nd-pink) !important;
+  background: var(--nd-pink-fill) !important;
   color: var(--nd-bg) !important;
   font-weight: bold;
 }
@@ -2976,7 +2976,7 @@ html:not(.touch) .listing:not(.withselection) tbody tr > td.selection + td {
 html:not(.touch) .listing li > a:focus,
 html:not(.touch) .listing.focus tbody tr.focused > td:first-child,
 html:not(.touch) .listing.focus:not(.withselection) tbody tr.focused > td.selection + td {
-  border-left: 2px solid var(--nd-pink);
+  border-left: 2px solid var(--nd-pink-fill);
   outline: 0;
 }
 table.listing {
@@ -4204,7 +4204,7 @@ html.layout-phone .formcontainer .formbuttons {
   color: var(--nd-ink);
 }
 .formcontent.raweditor .CodeMirror-focused {
-  border-color: var(--nd-pink);
+  border-color: var(--nd-pink-fill);
   box-shadow: 0 0 0 0.2rem transparent;
 }
 .formcontent.raweditor .CodeMirror-linebackground.line-error {
@@ -4381,7 +4381,7 @@ html.layout-phone .formcontainer .formbuttons {
   border: 1px solid var(--nd-edge);
 }
 .multi-input > .content.focused {
-  border-color: var(--nd-pink);
+  border-color: var(--nd-pink-fill);
   box-shadow: 0 0 0 0.2rem transparent;
 }
 .multi-input a.icon.reset:before {
@@ -4500,7 +4500,7 @@ fieldset .file-upload {
   height: auto;
 }
 .recipient-input.focus {
-  border-color: var(--nd-pink);
+  border-color: var(--nd-pink-fill);
   box-shadow: 0 0 0 0.2rem transparent;
 }
 .recipient-input li {
@@ -4596,7 +4596,7 @@ body > li.recipient.ui-sortable-helper.ui-sortable-helper {
   display: none;
 }
 .tagedit-list[tabindex="-1"] {
-  border-color: var(--nd-pink);
+  border-color: var(--nd-pink-fill);
   box-shadow: 0 0 0 0.2rem transparent;
 }
 .tagedit-list li.tagedit-listelement-new {
@@ -4758,7 +4758,7 @@ body > li.recipient.ui-sortable-helper.ui-sortable-helper {
 }
 .form-control:focus {
   color: var(--nd-ink);
-  border-color: var(--nd-pink);
+  border-color: var(--nd-pink-fill);
   box-shadow: 0 0 0 0.2rem transparent;
 }
 .form-control.is-invalid {
@@ -4792,7 +4792,7 @@ body > li.recipient.ui-sortable-helper.ui-sortable-helper {
 }
 .input-group-text input:focus {
   z-index: 1;
-  border-color: var(--nd-pink) !important;
+  border-color: var(--nd-pink-fill) !important;
 }
 .custom-switch {
   padding-left: 0;
@@ -4806,7 +4806,7 @@ body > li.recipient.ui-sortable-helper.ui-sortable-helper {
   box-shadow: 0 0 0 0.2rem transparent;
 }
 .custom-switch .custom-control-input:focus:not(:checked) ~ .custom-control-label::before {
-  border-color: var(--nd-pink);
+  border-color: var(--nd-pink-fill);
 }
 .custom-switch .custom-control-input:checked ~ .custom-control-label::before {
   border-color: var(--nd-muted);
@@ -4880,7 +4880,7 @@ html.touch .custom-switch .custom-control-input:checked ~ .custom-control-label:
   margin-top: 3px;
 }
 .custom-file-input:focus ~ .custom-file-label {
-  border-color: var(--nd-pink);
+  border-color: var(--nd-pink-fill);
   box-shadow: 0 0 0 0.2rem transparent;
 }
 /**
@@ -4907,7 +4907,7 @@ div.tox.tox-tinymce {
   border: 1px solid var(--nd-edge);
 }
 div.tox.focused {
-  border-color: var(--nd-pink) !important;
+  border-color: var(--nd-pink-fill) !important;
   box-shadow: 0 0 0 0.2rem transparent !important;
 }
 div.tox .tox-toolbar-overlord {
@@ -5119,7 +5119,7 @@ div.tox .tox-color-input > input:focus,
 div.tox .tox-listboxfield .tox-listbox--select:focus,
 div.tox .tox-textarea:focus,
 div.tox .tox-textfield:focus {
-  border-color: var(--nd-pink);
+  border-color: var(--nd-pink-fill);
   box-shadow: 0 0 0 0.2rem transparent;
 }
 div.tox .tox-listbox__select-label {
@@ -6085,7 +6085,7 @@ html.dark-mode .form-control:focus {
 html.dark-mode .custom-file-label:focus:not(.is-invalid),
 html.dark-mode .form-control:focus:not(.is-invalid) {
   color: var(--nd-ink) !important;
-  border-color: var(--nd-pink);
+  border-color: var(--nd-pink-fill);
 }
 html.dark-mode .custom-file-label::after {
   color: var(--nd-ink);
@@ -6104,7 +6104,7 @@ html.dark-mode .custom-switch .custom-control-input:disabled ~ .custom-control-l
   opacity: 0.4;
 }
 html.dark-mode .custom-switch .custom-control-input:checked ~ .custom-control-label::before {
-  background-color: var(--nd-pink);
+  background-color: var(--nd-pink-fill);
 }
 html.dark-mode .custom-switch .custom-control-input:checked ~ .custom-control-label::after {
   background-color: var(--nd-ink);
@@ -6117,7 +6117,7 @@ html.dark-mode .multi-input:not(.is-invalid) > .content {
   border-color: var(--nd-edge);
 }
 html.dark-mode .multi-input:not(.is-invalid) > .content.focused {
-  border-color: var(--nd-pink);
+  border-color: var(--nd-pink-fill);
 }
 html.dark-mode .input-group-text {
   color: var(--nd-ink);
@@ -6125,7 +6125,7 @@ html.dark-mode .input-group-text {
   border-color: var(--nd-edge);
 }
 html.dark-mode .input-group a:focus {
-  border-color: var(--nd-pink);
+  border-color: var(--nd-pink-fill);
   box-shadow: 0 0 0 0.2rem transparent;
   z-index: 1;
 }
@@ -6135,7 +6135,7 @@ html.dark-mode .form-control-plaintext {
 html.dark-mode .recipient-input.focus {
   color: var(--nd-ink);
   background-color: var(--nd-bg);
-  border-color: var(--nd-pink);
+  border-color: var(--nd-pink-fill);
 }
 html.dark-mode .recipient-input a.button.icon,
 html.dark-mode .recipient-input input {
@@ -6174,7 +6174,7 @@ html.dark-mode .formcontent.raweditor .CodeMirror {
 }
 html.dark-mode .formcontent.raweditor .CodeMirror-focused {
   background-color: var(--nd-bg);
-  border-color: var(--nd-pink);
+  border-color: var(--nd-pink-fill);
 }
 html.dark-mode .CodeMirror-selected,
 html.dark-mode .CodeMirror-line::selection,
@@ -6628,6 +6628,7 @@ html.dark-mode .pgpkeyimport li.uid::before {
   --nd-muted: #5f5670;
   --nd-dimmest: #8d84a0;
   --nd-pink: #b80061;
+  --nd-pink-fill: #d6007a;
   --nd-purple: #6a3fd0;
   --nd-code-string: #8a6100;
   --nd-diff-add: #1d7630;
@@ -6667,6 +6668,7 @@ html.dark-mode {
   --nd-muted: #9c93ab;
   --nd-dimmest: #6f6880;
   --nd-pink: #ff2d95;
+  --nd-pink-fill: #ff2d95;
   --nd-purple: #b48cff;
   --nd-code-string: #e5c07b;
   --nd-diff-add: #7ee787;
@@ -6707,6 +6709,7 @@ html.dark-mode {
     --nd-muted: #5f5670;
     --nd-dimmest: #8d84a0;
     --nd-pink: #b80061;
+    --nd-pink-fill: #d6007a;
     --nd-purple: #6a3fd0;
     --nd-code-string: #8a6100;
     --nd-diff-add: #1d7630;
@@ -6747,6 +6750,7 @@ html.dark-mode .message-htmlpart {
   --nd-muted: #5f5670;
   --nd-dimmest: #8d84a0;
   --nd-pink: #b80061;
+  --nd-pink-fill: #d6007a;
   --nd-purple: #6a3fd0;
   --nd-code-string: #8a6100;
   --nd-diff-add: #1d7630;
@@ -6777,7 +6781,7 @@ html.dark-mode .message-htmlpart {
   --nd-panel-wash: #e6dff1;
 }
 html:root {
-  accent-color: var(--nd-pink);
+  accent-color: var(--nd-pink-fill);
 }
 html:root *:not(.message-htmlpart *),
 html:root *:not(.message-htmlpart *)::before,
@@ -6801,7 +6805,7 @@ html:root .spinner-grow {
 html:root body {
   color: var(--nd-ink);
   background-color: var(--nd-bg);
-  caret-color: var(--nd-pink);
+  caret-color: var(--nd-pink-fill);
   scrollbar-color: var(--nd-dimmest) transparent;
 }
 html:root ::selection {
@@ -6809,7 +6813,7 @@ html:root ::selection {
   color: var(--nd-ink);
 }
 html:root :focus-visible {
-  outline: 1px solid var(--nd-pink);
+  outline: 1px solid var(--nd-pink-fill);
   outline-offset: -1px;
 }
 html:root #layout > div > .header,
@@ -6938,7 +6942,7 @@ html:root #taskmenu a.selected,
 html:root #taskmenu a.selected:hover {
   color: var(--nd-pink);
   background: var(--nd-wash-pink);
-  box-shadow: inset 3px 0 var(--nd-pink) !important;
+  box-shadow: inset 3px 0 var(--nd-pink-fill) !important;
 }
 html:root #taskmenu .action-buttons a {
   color: var(--nd-purple);
@@ -7034,7 +7038,7 @@ html:root .listing tr.selected td {
 html:root .listing tbody tr.selected > td:first-child,
 html:root .listing:not(.withselection) tbody tr.selected > td.selection + td,
 html:root .listing li.selected > a {
-  box-shadow: inset 2px 0 var(--nd-pink) !important;
+  box-shadow: inset 2px 0 var(--nd-pink-fill) !important;
 }
 html:root .listing li.selected ul {
   background-color: transparent;
@@ -7054,7 +7058,7 @@ html:root #settings-menu li.selected > a,
 html:root .folderlist li.selected > a {
   color: var(--nd-pink);
   background-color: var(--nd-wash-pink);
-  box-shadow: inset 3px 0 var(--nd-pink) !important;
+  box-shadow: inset 3px 0 var(--nd-pink-fill) !important;
 }
 html:root ul.treelist li.selected > a:before,
 html:root ul.treelist li.selected > div > a:before,
@@ -7157,7 +7161,7 @@ html:root .ui-button:not(:disabled):not(.disabled):focus,
 html:root .ui-dialog .ui-dialog-buttonpane .ui-button:not(:disabled):not(.disabled):focus {
   color: var(--nd-pink);
   background: var(--nd-wash);
-  border-color: var(--nd-pink);
+  border-color: var(--nd-pink-fill);
 }
 html:root .btn:not(:disabled):not(.disabled):active,
 html:root .btn-secondary:not(:disabled):not(.disabled):active,
@@ -7210,7 +7214,7 @@ html:root .ui-dialog .ui-dialog-buttonpane .ui-button.mainaction:not(:disabled):
 html:root #rcmloginsubmit:not(:disabled):not(.disabled):focus {
   color: var(--nd-pink);
   background: var(--nd-wash-pink);
-  border-color: var(--nd-pink);
+  border-color: var(--nd-pink-fill);
 }
 html:root .btn-danger,
 html:root .btn.delete,
@@ -7307,7 +7311,7 @@ html:root .recipient-input:focus-within,
 html:root .input-group .form-control:focus-within {
   color: var(--nd-ink);
   background-color: var(--nd-bg);
-  border-color: var(--nd-pink);
+  border-color: var(--nd-pink-fill);
   outline: 0;
 }
 html:root .form-control::placeholder,
@@ -7400,13 +7404,13 @@ html:root .custom-control-label::before {
 }
 html:root input[type="checkbox"].form-check-input:hover,
 html:root input[type="radio"].form-check-input:hover {
-  border-color: var(--nd-pink);
+  border-color: var(--nd-pink-fill);
 }
 html:root input[type="checkbox"].form-check-input:checked,
 html:root input[type="radio"].form-check-input:checked,
 html:root .custom-control-input:checked ~ .custom-control-label::before {
-  background-color: var(--nd-pink);
-  border-color: var(--nd-pink);
+  background-color: var(--nd-pink-fill);
+  border-color: var(--nd-pink-fill);
 }
 html:root .custom-switch .custom-control-label::before {
   background-color: transparent;
@@ -7421,17 +7425,17 @@ html:root .custom-switch .custom-control-label::after {
 }
 html:root .custom-switch .custom-control-input:not(:disabled) ~ .custom-control-label:hover::before,
 html:root .custom-switch .custom-control-input:focus-visible ~ .custom-control-label::before {
-  border-color: var(--nd-pink);
+  border-color: var(--nd-pink-fill);
 }
 html:root .custom-switch .custom-control-input:checked ~ .custom-control-label::before {
   background-color: transparent;
-  border-color: var(--nd-pink);
-  background-image: linear-gradient(var(--nd-pink), var(--nd-pink));
+  border-color: var(--nd-pink-fill);
+  background-image: linear-gradient(var(--nd-pink-fill), var(--nd-pink-fill));
   background-size: 2px 8px;
   background-position: 6px center;
 }
 html:root .custom-switch .custom-control-input:checked ~ .custom-control-label::after {
-  background-color: var(--nd-pink);
+  background-color: var(--nd-pink-fill);
 }
 html:root .custom-switch .custom-control-input:disabled ~ .custom-control-label::before {
   border-color: var(--nd-line);
@@ -7471,7 +7475,7 @@ html:root .ui-tabs-nav a.selected {
   color: var(--nd-ink);
   background: var(--nd-bg);
   border-color: var(--nd-line) var(--nd-line) transparent;
-  box-shadow: inset 0 2px var(--nd-pink) !important;
+  box-shadow: inset 0 2px var(--nd-pink-fill) !important;
 }
 html:root .popover,
 html:root .popupmenu.popover,
@@ -7690,14 +7694,14 @@ html:root .quota-widget {
   color: var(--nd-muted);
 }
 html:root .quota-widget .value {
-  background-color: var(--nd-pink);
+  background-color: var(--nd-pink-fill);
 }
 html:root .iframe-loader {
   background-color: var(--nd-scrim);
 }
 html:root .iframe-loader .spinner-border {
   color: var(--nd-pink);
-  border-color: var(--nd-pink) var(--nd-line) var(--nd-pink) var(--nd-pink);
+  border-color: var(--nd-pink-fill) var(--nd-line) var(--nd-pink-fill) var(--nd-pink-fill);
 }
 html:root .spinner-border {
   color: var(--nd-pink);
@@ -7710,7 +7714,7 @@ html:root .floating-action-buttons a.button {
 }
 html:root .floating-action-buttons a.button:hover {
   color: var(--nd-pink);
-  border-color: var(--nd-pink);
+  border-color: var(--nd-pink-fill);
 }
 html:root .listing-hover-menu {
   background-color: var(--nd-panel);
