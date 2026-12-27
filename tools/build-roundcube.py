@@ -48,7 +48,7 @@ LESS = "less@4.9.1"
 
 CORE = ("bg", "panel", "line", "edge", "ink", "muted", "dimmest", "pink", "purple",
         "code-string", "diff-add", "diff-del")
-# The two quote levels past purple, from the terminal colors.
+# The two quote levels past muted, from the terminal colors.
 ANSI = {"cyan": "6 cyan", "blue": "4 blue"}
 
 

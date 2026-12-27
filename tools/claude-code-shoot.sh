@@ -23,5 +23,5 @@ cp "$root"/claude-code/neon-doll-*.json "$tmp/home/.claude/themes/"
 for v in dark light; do
   echo "{\"theme\": \"custom:neon-doll-$v\"}" > "$tmp/home/.claude/settings.json"
   shotbox term --shoot "$dir/claude-code-$v.png" --scheme "$root/tilix/neon-doll-$v.json" \
-      --seed "$tmp/home" --size 84x31 --when 'Syntax theme' --sleep 1 -- claude
+      --seed "$tmp/home" --size 84x31 --when 'to navigate' --sleep 1 -- claude
 done

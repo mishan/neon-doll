@@ -7,7 +7,7 @@
     dim_foreground: "#5f5670",
     normal: (
         black: "#d6cce2",
-        red: "#c4312a",
+        red: "#b02418",
         green: "#1d7630",
         yellow: "#8a6100",
         blue: "#3f5cd0",
@@ -17,7 +17,7 @@
     ),
     bright: (
         black: "#5f5670",
-        red: "#802627",
+        red: "#741e1c",
         green: "#1c4f2a",
         yellow: "#5d430e",
         blue: "#30408a",
@@ -27,7 +27,7 @@
     ),
     dim: (
         black: "#e0d8e9",
-        red: "#d36c68",
+        red: "#c5625c",
         green: "#5e9c6d",
         yellow: "#ab8d4b",
         blue: "#768add",

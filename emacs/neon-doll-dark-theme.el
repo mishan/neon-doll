@@ -47,7 +47,7 @@
 
 (defconst neon-doll-dark-palette
   '((bg . "#0f0d14")
-    (panel . "#16131d")
+    (panel . "#1c1826")
     (line . "#2a2438")
     (ink . "#ebe6f0")
     (muted . "#9c93ab")
@@ -59,7 +59,7 @@
     (del . "#ff7b72")
     (wash . "#191522")
     (wash-strong . "#201a2c")
-    (grid . "#1e1829")
+    (grid . "#171320")
     (press . "#29213a")
     (select . "#57173b")
     (wash-pink . "#351229")

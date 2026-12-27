@@ -6,7 +6,7 @@
    the key.
 
    bg            #0f0d14                    the page
-   panel         #16131d                    anything that sits on the page
+   panel         #1c1826                    anything that sits on the page
    line          #2a2438                    panel edges
    edge          #6f6880                    a control's edge
    ink           #ebe6f0                    text
@@ -25,7 +25,7 @@
    tint-pink     rgba(255, 45, 149, 0.35)   pink edge, soft
    select-pink   rgba(255, 45, 149, 0.30)   text selection
    string-bg     rgba(229, 192, 123, 0.10)  warning field
-   osd-bg        rgba(22, 19, 29, 0.90)     OSDs and switchers
+   osd-bg        rgba(28, 24, 38, 0.90)     OSDs and switchers
    on-fill       #0f0d14                    text on a pink fill
    wall-ink      #ebe6f0                    text on the lock screen wallpaper
    wall-muted    #9c93ab                    secondary text there
@@ -921,7 +921,7 @@ stage { color: #ebe6f0; }
 /* The unlock dialog's own button tone is set with more specific selectors. */
 .unlock-dialog .button, .unlock-dialog .icon-button,
 .unlock-dialog .login-button, .unlock-dialog .web-login-prompt-button {
-  background-color: rgba(22, 19, 29, 0.90);
+  background-color: rgba(28, 24, 38, 0.90);
 }
 
 /* Links: purple, pink on hover. */
@@ -940,7 +940,7 @@ StEntry:hover, .search-entry:hover,
 .app-folder-dialog .folder-name-container .folder-name-entry:hover,
 .login-dialog .login-dialog-prompt-entry:hover, .unlock-dialog .login-dialog-prompt-entry:hover {
   color: #ebe6f0;
-  background-color: #16131d;
+  background-color: #1c1826;
   box-shadow: inset 0 0 0 1px #6f6880 !important;
   caret-color: #ff2d95;
   selection-background-color: rgba(255, 45, 149, 0.30);
@@ -950,7 +950,7 @@ StEntry:focus, .search-entry:focus,
 .app-folder-dialog .folder-name-container .folder-name-entry:focus,
 .login-dialog .login-dialog-prompt-entry:focus, .unlock-dialog .login-dialog-prompt-entry:focus {
   color: #ebe6f0;
-  background-color: #16131d;
+  background-color: #1c1826;
   box-shadow: inset 0 0 0 2px #ff2d95 !important;
 }
 StEntry:insensitive, .search-entry:insensitive,
@@ -979,7 +979,7 @@ StEntry StIcon.capslock-warning { warning-color: #e5c07b; }
 
 .toggle-switch {
   width: 42px;
-  background-color: #16131d;
+  background-color: #1c1826;
   background-image: url("switch-track-off.svg");
   background-repeat: no-repeat;
   box-shadow: inset 0 0 0 1px #6f6880 !important;
@@ -998,7 +998,7 @@ StEntry StIcon.capslock-warning { warning-color: #e5c07b; }
 /* On is already outlined in pink, so hover can't just turn the edge pink:
    it thickens it, and the cursor lightens. */
 .toggle-switch:hover, .popup-menu-item:focus .toggle-switch {
-  background-color: #16131d;
+  background-color: #1c1826;
   box-shadow: inset 0 0 0 2px #ff2d95 !important;
 }
 .toggle-switch:hover .handle, .popup-menu-item:focus .toggle-switch .handle {
@@ -1006,7 +1006,7 @@ StEntry StIcon.capslock-warning { warning-color: #e5c07b; }
 }
 
 .toggle-switch:checked, .toggle-switch:checked:hover {
-  background-color: #16131d;
+  background-color: #1c1826;
   background-image: url("switch-track-on.svg");
   box-shadow: inset 0 0 0 1px #ff2d95 !important;
 }
@@ -1025,7 +1025,7 @@ StEntry StIcon.capslock-warning { warning-color: #e5c07b; }
    transparent background, so the slot keeps the panel color to keep its
    edge; switches only sit on panels, so it looks the same. */
 .toggle-switch:insensitive, .popup-menu-item:insensitive .toggle-switch {
-  background-color: #16131d;
+  background-color: #1c1826;
   background-image: url("switch-track-off-disabled.svg");
   box-shadow: inset 0 0 0 1px #2a2438 !important;
 }
@@ -1066,7 +1066,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 
 .popup-menu { color: #ebe6f0; }
 .popup-menu-content, .candidate-popup-content {
-  background-color: #16131d;
+  background-color: #1c1826;
   border: 1px solid #2a2438;
 }
 .popup-menu-item { color: #ebe6f0; }
@@ -1138,14 +1138,13 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
   color: #ff2d95;
   background-color: rgba(180, 140, 255, 0.16);
 }
-/* A checked toggle carries the site's rail on its left, as a selected
-   sidebar row does in GTK. */
+/* On looks as it does on every other button: the wash and a pink edge. */
 .quick-toggle:checked, .quick-toggle:hover:checked, .quick-toggle:active:checked,
 .quick-toggle:focus:checked, .quick-toggle:focus:hover:checked,
 .quick-toggle:active:hover:checked, .quick-toggle:active:focus:checked {
   color: #ff2d95;
   background-color: rgba(255, 45, 149, 0.08);
-  box-shadow: inset 3px 0 0 0 #ff2d95 !important;
+  box-shadow: inset 0 0 0 1px #ff2d95 !important;
 }
 .quick-toggle-has-menu .quick-toggle-menu-button:checked,
 .quick-toggle-has-menu .quick-toggle-menu-button:checked:hover,
@@ -1158,8 +1157,6 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
   background-color: rgba(255, 45, 149, 0.08);
   box-shadow: none !important;
 }
-/* Focus swaps the rail for the ring, since St draws one box-shadow; the
-   wash still says checked. */
 .quick-toggle:focus:checked, .quick-toggle:focus:hover:checked,
 .quick-toggle:active:focus:checked,
 .quick-toggle-has-menu .quick-toggle-menu-button:checked:focus,
@@ -1217,7 +1214,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .calendar, .datemenu-today-button, .events-button, .world-clocks-button,
 .weather-button, .message {
   color: #ebe6f0;
-  background-color: #16131d;
+  background-color: #1c1826;
   border: 1px solid #2a2438 !important;
 }
 .datemenu-today-button, .events-button, .world-clocks-button, .weather-button {
@@ -1226,7 +1223,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .calendar:hover, .calendar:active, .calendar:active:hover,
 .calendar:focus, .calendar:focus:hover, .calendar:active:focus {
   color: #ebe6f0;
-  background-color: #16131d;
+  background-color: #1c1826;
   box-shadow: none !important;
 }
 .datemenu-today-button:hover, .events-button:hover, .world-clocks-button:hover,
@@ -1238,7 +1235,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
   color: #ebe6f0;
   /* Opaque: a notification banner floats over windows, and a translucent
      wash let them show through it on hover. */
-  background-color: #1f1a2b;
+  background-color: #251f33;
   border-color: #ff2d95 !important;
   box-shadow: none !important;
 }
@@ -1254,7 +1251,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .world-clocks-button:active:hover, .weather-button:active:hover, .message:active:hover,
 .datemenu-today-button:active:focus, .events-button:active:focus,
 .world-clocks-button:active:focus, .weather-button:active:focus, .message:active:focus {
-  background-color: #2f2641;
+  background-color: #342b49;
 }
 .calendar:insensitive, .datemenu-today-button:insensitive {
   color: #6f6880;
@@ -1333,7 +1330,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .message-list { border-color: #2a2438; }
 .message-list .message-list-placeholder { color: #9c93ab; }
 
-.message:second-in-stack { background-color: #16131d; }
+.message:second-in-stack { background-color: #1c1826; }
 .message:lower-in-stack { background-color: #0f0d14; }
 .message .message-header { color: #9c93ab; }
 .message .message-header .message-header-content .message-source-title { color: #ebe6f0; }
@@ -1349,7 +1346,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .message-notification-group .message-group-header { color: #9c93ab; }
 
 .notification-banner {
-  background-color: #16131d;
+  background-color: #1c1826;
   border: 1px solid #2a2438 !important;
 }
 
@@ -1357,7 +1354,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 
 .workspace-switcher, .switcher-list, .resize-popup, .osd-window {
   color: #ebe6f0;
-  background-color: rgba(22, 19, 29, 0.90);
+  background-color: rgba(28, 24, 38, 0.90);
   border: 1px solid #2a2438;
 }
 .osd-window .level {
@@ -1367,7 +1364,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 }
 .osd-monitor-label, .osd-break-countdown-label {
   color: #ff2d95;
-  background-color: rgba(22, 19, 29, 0.90);
+  background-color: rgba(28, 24, 38, 0.90);
   border: 1px solid #ff2d95;
 }
 .ws-switcher-indicator { background-color: #6f6880; }
@@ -1410,19 +1407,19 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 
 .dash-label, .window-caption {
   color: #ebe6f0;
-  background-color: #16131d;
+  background-color: #1c1826;
   border: 1px solid #2a2438;
 }
 .window-close {
   color: #ebe6f0;
-  background-color: #16131d;
+  background-color: #1c1826;
   border: 1px solid #6f6880;
 }
-.window-close:hover { color: #ff2d95; border-color: #ff2d95; background-color: #16131d; }
+.window-close:hover { color: #ff2d95; border-color: #ff2d95; background-color: #1c1826; }
 .window-close:active { color: #ff2d95; background-color: rgba(255, 45, 149, 0.08); }
 
 #dash .dash-background {
-  background-color: #16131d;
+  background-color: #1c1826;
   border: 1px solid #2a2438;
 }
 #dash .dash-separator { background-color: #2a2438; }
@@ -1466,9 +1463,9 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
   color: #ff2d95;
   background-color: rgba(255, 45, 149, 0.08);
 }
-/* The running-app dot doubles as the current-app mark, so it is pink. */
+/* Every running app has a dot, so it says running, not where you are. */
 .app-grid-running-dot, #dash .dash-item-container .app-grid-running-dot {
-  background-color: #ff2d95;
+  background-color: #9c93ab;
 }
 
 .overview-tile, .grid-search-result,
@@ -1516,17 +1513,17 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 
 .app-folder {
   color: #ebe6f0;
-  background-color: #16131d;
+  background-color: #1c1826;
   box-shadow: inset 0 0 0 1px #2a2438 !important;
 }
 .app-folder:hover {
   color: #ff2d95;
-  background-color: #16131d;
+  background-color: #1c1826;
   box-shadow: inset 0 0 0 1px #ff2d95 !important;
 }
 .app-folder:focus, .app-folder:focus:hover {
   color: #ff2d95;
-  background-color: #16131d;
+  background-color: #1c1826;
   box-shadow: inset 0 0 0 1px #ff2d95 !important;
 }
 .app-folder:active, .app-folder:active:hover, .app-folder:active:focus {
@@ -1541,12 +1538,12 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 
 .app-folder-dialog {
   color: #ebe6f0;
-  background-color: #16131d;
+  background-color: #1c1826;
   box-shadow: inset 0 0 0 1px #2a2438 !important;
 }
 .app-folder-dialog .page-navigation-arrow, .page-navigation-arrow {
   color: #ebe6f0;
-  background-color: #16131d;
+  background-color: #1c1826;
   box-shadow: inset 0 0 0 1px #6f6880 !important;
 }
 .page-navigation-arrow > StIcon { color: #ebe6f0; }
@@ -1573,7 +1570,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 
 .workspace-thumbnails .workspace-thumbnail {
   color: #ebe6f0;
-  background-color: #16131d;
+  background-color: #1c1826;
   border: 1px solid #2a2438;
 }
 .workspace-thumbnail-indicator { border: 2px solid #ff2d95; }
@@ -1583,7 +1580,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 
 .search-section-content {
   color: #ebe6f0;
-  background-color: #16131d;
+  background-color: #1c1826;
   border: 1px solid #2a2438;
 }
 .search-statustext { color: #9c93ab; }
@@ -1684,7 +1681,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .login-dialog .user-widget .user-widget-label, .unlock-dialog .user-widget .user-widget-label { color: #ebe6f0; }
 .login-dialog .user-widget .user-icon, .unlock-dialog .user-widget .user-icon {
   color: #ebe6f0;
-  background-color: rgba(22, 19, 29, 0.90);
+  background-color: rgba(28, 24, 38, 0.90);
 }
 .login-dialog-message-hint, .login-dialog-message,
 .login-dialog-banner-view .login-dialog-banner { color: #9c93ab; }
@@ -1695,7 +1692,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 /* On the wallpaper, the fields and buttons sit on the translucent OSD panel
    so they stay legible whatever the picture is. */
 .unlock-dialog .login-dialog-prompt-entry, .unlock-dialog .login-dialog-prompt-entry:hover {
-  background-color: rgba(22, 19, 29, 0.90);
+  background-color: rgba(28, 24, 38, 0.90);
 }
 .login-dialog .login-dialog-auth-list-title, .unlock-dialog .login-dialog-auth-list-title,
 .login-dialog .login-dialog-auth-list-title:selected, .login-dialog .login-dialog-auth-list-title:focus,
@@ -1709,13 +1706,13 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .login-dialog .login-dialog-auth-list-item, .unlock-dialog .login-dialog-auth-list-item,
 .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item {
   color: #ebe6f0;
-  background-color: rgba(22, 19, 29, 0.90);
+  background-color: rgba(28, 24, 38, 0.90);
   box-shadow: inset 0 0 0 1px #2a2438 !important;
 }
 .login-dialog .login-dialog-auth-list-item:hover, .unlock-dialog .login-dialog-auth-list-item:hover,
 .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:hover {
   color: #ff2d95;
-  background-color: rgba(22, 19, 29, 0.90);
+  background-color: rgba(28, 24, 38, 0.90);
   box-shadow: inset 0 0 0 1px #ff2d95 !important;
 }
 .login-dialog .login-dialog-auth-list-item:selected, .login-dialog .login-dialog-auth-list-item:focus,
@@ -1726,7 +1723,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:selected:hover,
 .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:focus:hover {
   color: #ff2d95;
-  background-color: rgba(22, 19, 29, 0.90);
+  background-color: rgba(28, 24, 38, 0.90);
   box-shadow: inset 3px 0 0 0 #ff2d95 !important;
 }
 .login-dialog .login-dialog-auth-list-item:active:focus,
@@ -1750,7 +1747,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .unlock-dialog-notifications-container .message,
 .unlock-dialog-notifications-container .unlock-dialog-notification-source {
   color: #ebe6f0;
-  background-color: rgba(22, 19, 29, 0.90);
+  background-color: rgba(28, 24, 38, 0.90);
   border: 1px solid #2a2438 !important;
 }
 .unlock-dialog-notifications-container .message.critical,
@@ -1777,10 +1774,10 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 
 .screenshot-ui-panel {
   color: #ebe6f0;
-  background-color: #16131d;
+  background-color: #1c1826;
   border: 1px solid #2a2438;
 }
-.screenshot-ui-close-button { color: #ebe6f0; background-color: #16131d; border: 1px solid #6f6880; }
+.screenshot-ui-close-button { color: #ebe6f0; background-color: #1c1826; border: 1px solid #6f6880; }
 .screenshot-ui-close-button:hover { color: #ff2d95; border-color: #ff2d95; }
 .screenshot-ui-shot-cast-container { background-color: rgba(180, 140, 255, 0.06); }
 .screenshot-ui-shot-cast-button:hover, .screenshot-ui-shot-cast-button:focus { color: #ff2d95; background-color: rgba(180, 140, 255, 0.06); }

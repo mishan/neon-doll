@@ -276,7 +276,7 @@ Part `glow`, into `~/.config/neon-doll/glow/`.
 `alias glow='glow -s ~/.config/neon-doll/glow/neon-doll-dark.json'` (or
 `-light`) in `~/.bashrc`, or the full path as `style:` in
 `~/.config/glow/glow.yml`; glow doesn't expand `~` there. Markdown as a man
-page: capitalized purple section headings, code in the editor schemes' colors.
+page: capitalized section headings, muted under the title, code in the editor schemes' colors.
 
 ### Claude Code
 

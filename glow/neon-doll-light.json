@@ -15,24 +15,19 @@
   },
   "heading": {
     "block_suffix": "\n",
-    "color": "5"
+    "color": "8"
   },
   "h1": {
-    "upper": true
+    "upper": true,
+    "color": "15"
   },
   "h2": {
     "upper": true
   },
   "h3": {},
-  "h4": {
-    "color": "8"
-  },
-  "h5": {
-    "color": "8"
-  },
-  "h6": {
-    "color": "8"
-  },
+  "h4": {},
+  "h5": {},
+  "h6": {},
   "text": {},
   "strikethrough": {
     "crossed_out": true
@@ -102,7 +97,7 @@
         "color": "#1a1522"
       },
       "error": {
-        "color": "#c4312a"
+        "color": "#b02418"
       },
       "comment": {
         "color": "#5f5670",
@@ -151,7 +146,7 @@
         "color": "#b80061"
       },
       "name_exception": {
-        "color": "#c4312a"
+        "color": "#b02418"
       },
       "name_function": {
         "color": "#1a1522"
@@ -175,7 +170,7 @@
         "color": "#6a3fd0"
       },
       "generic_deleted": {
-        "color": "#c4312a"
+        "color": "#b02418"
       },
       "generic_emph": {
         "italic": true

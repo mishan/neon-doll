@@ -135,8 +135,8 @@
             "background-color": "#f2e0ee"
         },
         "Error": {
-            "text-color": "#c4312a",
-            "selected-text-color": "#c4312a",
+            "text-color": "#b02418",
+            "selected-text-color": "#b02418",
             "underline": true
         }
     },
@@ -150,10 +150,10 @@
         "IndentationLine": "#d6cce2",
         "LineNumbers": "#8d84a0",
         "MarkBookmark": "#6a3fd0",
-        "MarkBreakpointActive": "#c4312a",
+        "MarkBreakpointActive": "#b02418",
         "MarkBreakpointDisabled": "#8d84a0",
         "MarkBreakpointReached": "#8a6100",
-        "MarkError": "#c4312a",
+        "MarkError": "#b02418",
         "MarkExecution": "#b80061",
         "MarkWarning": "#8a6100",
         "ModifiedLines": "#8a6100",
@@ -161,7 +161,7 @@
         "SavedLines": "#1d7630",
         "SearchHighlight": "#e3dbf4",
         "Separator": "#cdbeed",
-        "SpellChecking": "#c4312a",
+        "SpellChecking": "#b02418",
         "TabMarker": "#8d84a0",
         "TemplateBackground": "#f0ebf8",
         "TemplateFocusedPlaceholder": "#f2e0ee",
