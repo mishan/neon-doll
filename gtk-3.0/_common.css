@@ -63,9 +63,11 @@
 }
 radio:not(#_), treeview.view radio:not(#_) { border-radius: 9999px; }
 
-/* Transparent, not unset: GTK sizes a CSD window's resize border from the
+/* The focused window's outline is fuchsia: that's the one you're in.
+   Transparent, not unset: GTK sizes a CSD window's resize border from the
    shadow's extent. */
-decoration:not(#_) { box-shadow: 0 0 0 1px @line, 0 0 0 10px transparent; }
+decoration:not(#_) { box-shadow: 0 0 0 1px @pink, 0 0 0 10px transparent; }
+decoration:backdrop:not(#_) { box-shadow: 0 0 0 1px @line, 0 0 0 10px transparent; }
 .maximized decoration:not(#_), .fullscreen decoration:not(#_) { box-shadow: none; }
 .tiled decoration:not(#_), .tiled-top decoration:not(#_), .tiled-right decoration:not(#_),
 .tiled-bottom decoration:not(#_), .tiled-left decoration:not(#_) {

@@ -250,13 +250,15 @@ window.background {
 window.background.desktopwindow { background-image: none; }
 /* desktop-grid:end */
 
-/* A hairline instead of a drop shadow. The transparent spread is not
+/* A hairline instead of a drop shadow, fuchsia on the focused window, since
+   that's the one you're in. The transparent spread is not
    decoration: GTK sizes the resize handles from the shadow's extent. */
 window.csd {
-  outline: 1px solid var(--line);
+  outline: 1px solid var(--pink);
   outline-offset: -1px;
   box-shadow: 0 0 0 12px transparent;
 }
+window.csd:backdrop { outline-color: var(--line); }
 window.csd.maximized, window.csd.fullscreen, window.csd.tiled,
 window.csd.tiled-top, window.csd.tiled-bottom,
 window.csd.tiled-left, window.csd.tiled-right {
