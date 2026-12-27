@@ -166,6 +166,7 @@ def flat(variant):
         ("14 bright cyan", bright(cyan), "cyan + 40% --ink"),
         ("15 bright white", p["ink"], "--ink"),
     ]
+    p["cyan"] = cyan
     p["bright-red"] = bright(p["del"])
     p["bright-green"] = bright(p["add"])
     return p

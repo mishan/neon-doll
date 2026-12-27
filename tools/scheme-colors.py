@@ -32,7 +32,7 @@ def report(name):
         print("  %-12s %s" % (k, p[k]))
 
     print("\nText on --bg / on the current-line wash %s" % p["wash"])
-    for k in ("ink", "pink", "string", "muted", "purple", "dimmest", "add", "del"):
+    for k in ("ink", "pink", "string", "muted", "purple", "cyan", "dimmest", "add", "del"):
         print("  %-8s %s  %5.2f  %5.2f" % (k, p[k], contrast(p[k], bg), contrast(p[k], p["wash"])))
 
     print("\nOn tinted rows")
@@ -64,7 +64,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # Colors named in the GtkSourceView scheme, in this order.
 GSV_COLORS = ("bg", "panel", "line", "ink", "muted", "dimmest", "pink", "purple",
-              "string", "add", "del", "wash", "wash-strong", "grid", "press",
+              "cyan", "string", "add", "del", "wash", "wash-strong", "grid", "press",
               "select", "wash-pink", "edge-purple", "add-bg", "del-bg",
               "change-bg")
 
@@ -84,16 +84,16 @@ GSV_TEMPLATE = """<?xml version="1.0" encoding="UTF-8"?>
   code-block field; that field (wash) becomes the current line instead.
 
   Four syntax colors and no more. Every extra class folds onto one of them:
-    pink    keywords, statements, preprocessor, tags, attributes and macros
-    purple  numbers, constants, booleans, types, builtins, escapes,
-            variables with a sigil ($var), link text
+    purple  keywords, statements, preprocessor, tags, attributes and macros
+    cyan    numbers, constants, booleans, types, builtins, escapes,
+            variables with a sigil ($var)
     string  strings and characters
     muted   comments (italic), doc comments, shebangs
     ink     identifiers, functions, operators: everything else
-  Fuchsia is also position: the cursor, the current line number, the matching
+  Fuchsia is only position: the cursor, the current line number, the matching
   bracket and the selection (which is where the search match under the cursor
-  lands). Purple is the resting state: other search matches, the secondary
-  cursor, links. Diff rows carry both a text color and a full-width tint.
+  lands). Outside code, purple is the resting state: other search matches, the
+  secondary cursor, links. Diff rows carry both a text color and a full-width tint.
 -->
 <style-scheme id="neon-doll-{variant}" name="Neon Doll {Title}" version="1.0">
   <author>Misha Nasledov</author>
@@ -131,26 +131,26 @@ GSV_TEMPLATE = """<?xml version="1.0" encoding="UTF-8"?>
   <style name="def:doc-comment-element"  foreground="purple" italic="true"/>
 
   <!-- Constants -->
-  <style name="def:constant"             foreground="purple"/>
-  <style name="def:special-constant"     foreground="purple"/>
-  <style name="def:boolean"              foreground="purple"/>
-  <style name="def:number"               foreground="purple"/>
-  <style name="def:decimal"              foreground="purple"/>
-  <style name="def:base-n-integer"       foreground="purple"/>
-  <style name="def:floating-point"       foreground="purple"/>
-  <style name="def:complex"              foreground="purple"/>
+  <style name="def:constant"             foreground="cyan"/>
+  <style name="def:special-constant"     foreground="cyan"/>
+  <style name="def:boolean"              foreground="cyan"/>
+  <style name="def:number"               foreground="cyan"/>
+  <style name="def:decimal"              foreground="cyan"/>
+  <style name="def:base-n-integer"       foreground="cyan"/>
+  <style name="def:floating-point"       foreground="cyan"/>
+  <style name="def:complex"              foreground="cyan"/>
   <style name="def:character"            foreground="string"/>
   <style name="def:string"               foreground="string"/>
-  <style name="def:special-char"         foreground="purple"/>
+  <style name="def:special-char"         foreground="cyan"/>
 
   <!-- Code -->
-  <style name="def:keyword"              foreground="pink"/>
-  <style name="def:statement"            foreground="pink"/>
-  <style name="def:preprocessor"         foreground="pink"/>
-  <style name="def:type"                 foreground="purple"/>
+  <style name="def:keyword"              foreground="purple"/>
+  <style name="def:statement"            foreground="purple"/>
+  <style name="def:preprocessor"         foreground="purple"/>
+  <style name="def:type"                 foreground="cyan"/>
   <style name="def:identifier"           foreground="ink"/>
   <style name="def:function"             foreground="ink"/>
-  <style name="def:builtin"              foreground="purple"/>
+  <style name="def:builtin"              foreground="cyan"/>
   <style name="def:operator"             foreground="ink"/>
 
   <!-- Diagnostics -->
@@ -182,28 +182,28 @@ GSV_TEMPLATE = """<?xml version="1.0" encoding="UTF-8"?>
   <style name="diff:diff-file"           foreground="muted"/>
   <style name="diff:special-case"        foreground="muted"/>
 
-  <!-- A variable with a sigil is purple, as $slot is on the site. -->
-  <style name="php:variable"             foreground="purple"/>
-  <style name="sh:variable"              foreground="purple"/>
-  <style name="perl:variable"            foreground="purple"/>
-  <style name="ruby:instance-variable"   foreground="purple"/>
+  <!-- A variable with a sigil is cyan, like a value. -->
+  <style name="php:variable"             foreground="cyan"/>
+  <style name="sh:variable"              foreground="cyan"/>
+  <style name="perl:variable"            foreground="cyan"/>
+  <style name="ruby:instance-variable"   foreground="cyan"/>
 
   <!-- Markup tags are keywords; attributes are keys. -->
-  <style name="xml:element-name"         foreground="pink"/>
-  <style name="xml:attribute-name"       foreground="purple"/>
+  <style name="xml:element-name"         foreground="purple"/>
+  <style name="xml:attribute-name"       foreground="cyan"/>
   <style name="xml:attribute-value"      foreground="string"/>
-  <style name="xml:namespace"            foreground="purple"/>
-  <style name="xml:processing-instruction" foreground="pink"/>
-  <style name="css:property-name"        foreground="purple"/>
-  <style name="css:vendor-specific"      foreground="purple"/>
+  <style name="xml:namespace"            foreground="cyan"/>
+  <style name="xml:processing-instruction" foreground="purple"/>
+  <style name="css:property-name"        foreground="cyan"/>
+  <style name="css:vendor-specific"      foreground="cyan"/>
 
   <!-- Language odds and ends, folded onto the four. -->
-  <style name="c:printf"                 foreground="purple"/>
-  <style name="rust:macro"               foreground="pink"/>
-  <style name="rust:attribute"           foreground="pink"/>
-  <style name="rust:lifetime"            foreground="purple"/>
-  <style name="python:decorator"         foreground="pink"/>
-  <style name="json:keyname"             foreground="purple"/>
+  <style name="c:printf"                 foreground="cyan"/>
+  <style name="rust:macro"               foreground="purple"/>
+  <style name="rust:attribute"           foreground="purple"/>
+  <style name="rust:lifetime"            foreground="cyan"/>
+  <style name="python:decorator"         foreground="purple"/>
+  <style name="json:keyname"             foreground="cyan"/>
 </style-scheme>
 """
 
@@ -264,7 +264,7 @@ def write(path, text):
 # The contrast every theme is built to: 4.5:1 for text you need to read,
 # 3:1 for the edge that says where a control is. Not listed, on purpose:
 # dimmest, which is for what you can skip (line numbers among it).
-FLOORS = [(fg, bg, 4.5) for fg in ("ink", "muted", "pink", "purple", "string", "add", "del")
+FLOORS = [(fg, bg, 4.5) for fg in ("ink", "muted", "pink", "purple", "cyan", "string", "add", "del")
           for bg in ("bg", "panel")]
 FLOORS += [("edge", "bg", 3), ("edge", "panel", 3), ("ink", "select", 4.5),
            ("pink", "wash-pink-panel", 4.5), ("add", "add-bg", 4.5), ("del", "del-bg", 4.5)]

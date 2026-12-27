@@ -60,19 +60,19 @@ if &background ==# 'light'
   hi DiffChange guifg=NONE guibg=#efeae8 ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
   hi DiffText guifg=#8a6100 guibg=#efeae8 ctermfg=3 ctermbg=NONE gui=underline cterm=underline
   hi Comment guifg=#5f5670 guibg=NONE ctermfg=8 ctermbg=NONE gui=italic cterm=italic
-  hi Constant guifg=#6a3fd0 guibg=NONE ctermfg=5 ctermbg=NONE gui=NONE cterm=NONE
+  hi Constant guifg=#1d6a76 guibg=NONE ctermfg=6 ctermbg=NONE gui=NONE cterm=NONE
   hi String guifg=#8a6100 guibg=NONE ctermfg=3 ctermbg=NONE gui=NONE cterm=NONE
   hi Character guifg=#8a6100 guibg=NONE ctermfg=3 ctermbg=NONE gui=NONE cterm=NONE
-  hi Number guifg=#6a3fd0 guibg=NONE ctermfg=5 ctermbg=NONE gui=NONE cterm=NONE
-  hi Boolean guifg=#6a3fd0 guibg=NONE ctermfg=5 ctermbg=NONE gui=NONE cterm=NONE
-  hi Float guifg=#6a3fd0 guibg=NONE ctermfg=5 ctermbg=NONE gui=NONE cterm=NONE
+  hi Number guifg=#1d6a76 guibg=NONE ctermfg=6 ctermbg=NONE gui=NONE cterm=NONE
+  hi Boolean guifg=#1d6a76 guibg=NONE ctermfg=6 ctermbg=NONE gui=NONE cterm=NONE
+  hi Float guifg=#1d6a76 guibg=NONE ctermfg=6 ctermbg=NONE gui=NONE cterm=NONE
   hi Identifier guifg=#1a1522 guibg=NONE ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
   hi Function guifg=#1a1522 guibg=NONE ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
-  hi Statement guifg=#b80061 guibg=NONE ctermfg=13 ctermbg=NONE gui=NONE cterm=NONE
+  hi Statement guifg=#6a3fd0 guibg=NONE ctermfg=5 ctermbg=NONE gui=NONE cterm=NONE
   hi Operator guifg=#1a1522 guibg=NONE ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
-  hi PreProc guifg=#b80061 guibg=NONE ctermfg=13 ctermbg=NONE gui=NONE cterm=NONE
-  hi Type guifg=#6a3fd0 guibg=NONE ctermfg=5 ctermbg=NONE gui=NONE cterm=NONE
-  hi Special guifg=#6a3fd0 guibg=NONE ctermfg=5 ctermbg=NONE gui=NONE cterm=NONE
+  hi PreProc guifg=#6a3fd0 guibg=NONE ctermfg=5 ctermbg=NONE gui=NONE cterm=NONE
+  hi Type guifg=#1d6a76 guibg=NONE ctermfg=6 ctermbg=NONE gui=NONE cterm=NONE
+  hi Special guifg=#1d6a76 guibg=NONE ctermfg=6 ctermbg=NONE gui=NONE cterm=NONE
   hi Delimiter guifg=#1a1522 guibg=NONE ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
   hi Underlined guifg=#6a3fd0 guibg=NONE ctermfg=5 ctermbg=NONE gui=underline cterm=underline
   hi Ignore guifg=#8d84a0 guibg=NONE ctermfg=8 ctermbg=NONE gui=NONE cterm=NONE
@@ -134,19 +134,19 @@ else
   hi DiffChange guifg=NONE guibg=#241f1e ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
   hi DiffText guifg=#e5c07b guibg=#241f1e ctermfg=3 ctermbg=NONE gui=underline cterm=underline
   hi Comment guifg=#9c93ab guibg=NONE ctermfg=8 ctermbg=NONE gui=italic cterm=italic
-  hi Constant guifg=#b48cff guibg=NONE ctermfg=5 ctermbg=NONE gui=NONE cterm=NONE
+  hi Constant guifg=#7ed9e7 guibg=NONE ctermfg=6 ctermbg=NONE gui=NONE cterm=NONE
   hi String guifg=#e5c07b guibg=NONE ctermfg=3 ctermbg=NONE gui=NONE cterm=NONE
   hi Character guifg=#e5c07b guibg=NONE ctermfg=3 ctermbg=NONE gui=NONE cterm=NONE
-  hi Number guifg=#b48cff guibg=NONE ctermfg=5 ctermbg=NONE gui=NONE cterm=NONE
-  hi Boolean guifg=#b48cff guibg=NONE ctermfg=5 ctermbg=NONE gui=NONE cterm=NONE
-  hi Float guifg=#b48cff guibg=NONE ctermfg=5 ctermbg=NONE gui=NONE cterm=NONE
+  hi Number guifg=#7ed9e7 guibg=NONE ctermfg=6 ctermbg=NONE gui=NONE cterm=NONE
+  hi Boolean guifg=#7ed9e7 guibg=NONE ctermfg=6 ctermbg=NONE gui=NONE cterm=NONE
+  hi Float guifg=#7ed9e7 guibg=NONE ctermfg=6 ctermbg=NONE gui=NONE cterm=NONE
   hi Identifier guifg=#ebe6f0 guibg=NONE ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
   hi Function guifg=#ebe6f0 guibg=NONE ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
-  hi Statement guifg=#ff2d95 guibg=NONE ctermfg=13 ctermbg=NONE gui=NONE cterm=NONE
+  hi Statement guifg=#b48cff guibg=NONE ctermfg=5 ctermbg=NONE gui=NONE cterm=NONE
   hi Operator guifg=#ebe6f0 guibg=NONE ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
-  hi PreProc guifg=#ff2d95 guibg=NONE ctermfg=13 ctermbg=NONE gui=NONE cterm=NONE
-  hi Type guifg=#b48cff guibg=NONE ctermfg=5 ctermbg=NONE gui=NONE cterm=NONE
-  hi Special guifg=#b48cff guibg=NONE ctermfg=5 ctermbg=NONE gui=NONE cterm=NONE
+  hi PreProc guifg=#b48cff guibg=NONE ctermfg=5 ctermbg=NONE gui=NONE cterm=NONE
+  hi Type guifg=#7ed9e7 guibg=NONE ctermfg=6 ctermbg=NONE gui=NONE cterm=NONE
+  hi Special guifg=#7ed9e7 guibg=NONE ctermfg=6 ctermbg=NONE gui=NONE cterm=NONE
   hi Delimiter guifg=#ebe6f0 guibg=NONE ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
   hi Underlined guifg=#b48cff guibg=NONE ctermfg=5 ctermbg=NONE gui=underline cterm=underline
   hi Ignore guifg=#6f6880 guibg=NONE ctermfg=8 ctermbg=NONE gui=NONE cterm=NONE
