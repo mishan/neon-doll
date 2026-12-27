@@ -49,8 +49,8 @@ if &background ==# 'light'
   hi ModeMsg guifg=#5f5670 guibg=NONE ctermfg=8 ctermbg=NONE gui=NONE cterm=NONE
   hi ErrorMsg guifg=#b02418 guibg=NONE ctermfg=1 ctermbg=NONE gui=NONE cterm=NONE
   hi WarningMsg guifg=#8a6100 guibg=NONE ctermfg=3 ctermbg=NONE gui=NONE cterm=NONE
-  hi Cursor guifg=#f7f4fa guibg=#b80061 ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
-  hi lCursor guifg=#f7f4fa guibg=#b80061 ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
+  hi Cursor guifg=#f7f4fa guibg=#d6007a ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
+  hi lCursor guifg=#f7f4fa guibg=#d6007a ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
   hi SpellBad guifg=NONE guibg=NONE ctermfg=1 ctermbg=NONE gui=undercurl cterm=underline guisp=#b02418
   hi SpellCap guifg=NONE guibg=NONE ctermfg=3 ctermbg=NONE gui=undercurl cterm=underline guisp=#8a6100
   hi SpellRare guifg=NONE guibg=NONE ctermfg=5 ctermbg=NONE gui=undercurl cterm=underline guisp=#6a3fd0

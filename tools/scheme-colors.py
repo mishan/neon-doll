@@ -63,8 +63,8 @@ def report(name):
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # Colors named in the GtkSourceView scheme, in this order.
-GSV_COLORS = ("bg", "panel", "line", "ink", "muted", "dimmest", "pink", "purple",
-              "cyan", "string", "add", "del", "wash", "wash-strong", "grid", "press",
+GSV_COLORS = ("bg", "panel", "line", "ink", "muted", "dimmest", "pink", "pink-fill",
+              "purple", "cyan", "string", "add", "del", "wash", "wash-strong", "grid", "press",
               "select", "wash-pink", "edge-purple", "add-bg", "del-bg",
               "change-bg")
 
@@ -109,7 +109,7 @@ GSV_TEMPLATE = """<?xml version="1.0" encoding="UTF-8"?>
   <style name="text"                  foreground="ink" background="bg"/>
   <style name="selection"             foreground="ink" background="select"/>
   <style name="selection-unfocused"   foreground="ink" background="press"/>
-  <style name="cursor"                foreground="pink"/>
+  <style name="cursor"                foreground="pink-fill"/>
   <style name="secondary-cursor"      foreground="purple"/>
   <style name="current-line"          background="wash"/>
   <style name="line-numbers"          foreground="dimmest" background="bg"/>
@@ -240,7 +240,7 @@ def tilix(variant):
         "foreground-color": p["ink"],
         "background-color": p["bg"],
         "use-cursor-color": True,
-        "cursor-background-color": p["pink"],
+        "cursor-background-color": p["pink-fill"],
         "cursor-foreground-color": p["bg"],
         "use-highlight-color": True,
         "highlight-background-color": p["select"],
@@ -266,6 +266,7 @@ def write(path, text):
 # dimmest, which is for what you can skip (line numbers among it).
 FLOORS = [(fg, bg, 4.5) for fg in ("ink", "muted", "pink", "purple", "cyan", "string", "add", "del")
           for bg in ("bg", "panel")]
+FLOORS += [("pink-fill", "bg", 3), ("pink-fill", "panel", 3), ("bg", "pink-fill", 4.5)]
 FLOORS += [("edge", "bg", 3), ("edge", "panel", 3), ("ink", "select", 4.5),
            ("pink", "wash-pink-panel", 4.5), ("add", "add-bg", 4.5), ("del", "del-bg", 4.5)]
 

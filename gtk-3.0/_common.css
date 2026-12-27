@@ -56,9 +56,9 @@
   transition: none;
   text-shadow: none;
   -gtk-icon-shadow: none;
-  outline-color: @pink;
+  outline-color: @pink-fill;
   outline-style: solid;
-  caret-color: @pink;
+  caret-color: @pink-fill;
   -gtk-secondary-caret-color: @purple;
 }
 radio:not(#_), treeview.view radio:not(#_) { border-radius: 9999px; }
@@ -66,7 +66,7 @@ radio:not(#_), treeview.view radio:not(#_) { border-radius: 9999px; }
 /* The focused window's outline is fuchsia: that's the one you're in.
    Transparent, not unset: GTK sizes a CSD window's resize border from the
    shadow's extent. */
-decoration:not(#_) { box-shadow: 0 0 0 1px @pink, 0 0 0 10px transparent; }
+decoration:not(#_) { box-shadow: 0 0 0 1px @pink-fill, 0 0 0 10px transparent; }
 decoration:backdrop:not(#_) { box-shadow: 0 0 0 1px @line, 0 0 0 10px transparent; }
 .maximized decoration:not(#_), .fullscreen decoration:not(#_) { box-shadow: none; }
 .tiled decoration:not(#_), .tiled-top decoration:not(#_), .tiled-right decoration:not(#_),
@@ -177,7 +177,7 @@ calendar:selected:not(#_) {
   background-image: none;
   color: @ink;
 }
-row:selected:not(#_), flowbox flowboxchild:selected:not(#_) { box-shadow: inset 2px 0 @pink; }
+row:selected:not(#_), flowbox flowboxchild:selected:not(#_) { box-shadow: inset 2px 0 @pink-fill; }
 /* A tree paints its selection once per column, so a rail would repeat; pink
    text marks the row instead. It also paints nothing beneath the row, so the
    wash goes over a solid page. */
@@ -191,7 +191,7 @@ calendar:selected:not(#_) { color: @pink; }
 .sidebar row:selected:not(#_), stacksidebar row:selected:not(#_),
 placessidebar row:selected:not(#_), .sidebar row:selected:hover:not(#_) {
   background-color: @wash-pink;
-  box-shadow: inset 3px 0 @pink;
+  box-shadow: inset 3px 0 @pink-fill;
   color: @pink;
 }
 .sidebar row:selected image:not(#_), .sidebar row:selected label:not(#_) { color: @pink; }
@@ -213,10 +213,10 @@ notebook > header tab:checked:not(#_), notebook > header tab:checked:hover:not(#
   background-color: @bg;
   border-color: @line;
 }
-notebook > header.top tab:checked:not(#_) { box-shadow: inset 0 2px @pink; }
-notebook > header.bottom tab:checked:not(#_) { box-shadow: inset 0 -2px @pink; }
-notebook > header.left tab:checked:not(#_) { box-shadow: inset 2px 0 @pink; }
-notebook > header.right tab:checked:not(#_) { box-shadow: inset -2px 0 @pink; }
+notebook > header.top tab:checked:not(#_) { box-shadow: inset 0 2px @pink-fill; }
+notebook > header.bottom tab:checked:not(#_) { box-shadow: inset 0 -2px @pink-fill; }
+notebook > header.left tab:checked:not(#_) { box-shadow: inset 2px 0 @pink-fill; }
+notebook > header.right tab:checked:not(#_) { box-shadow: inset -2px 0 @pink-fill; }
 notebook > header.top tabs tab:not(#_), notebook > header.bottom tabs tab:not(#_) {
   border-style: none solid;
 }
@@ -253,7 +253,7 @@ spinbutton:not(.vertical) button:dir(rtl):not(#_) { border-style: none solid non
 
 button:hover:not(#_), button:hover:backdrop:not(#_) {
   color: @pink;
-  border-color: @pink;
+  border-color: @pink-fill;
 }
 button.flat:hover:not(#_), headerbar button:hover:not(#_), .titlebar button:hover:not(#_),
 toolbar button:hover:not(#_), actionbar button:hover:not(#_), notebook tab button:hover:not(#_),
@@ -278,7 +278,7 @@ stackswitcher button:checked:not(#_), .stack-switcher > button:checked:not(#_) {
   background-color: mix(@panel, @pink, 0.08);
   background-image: none;
 }
-button:checked:not(.flat):not(#_) { border-color: @pink; }
+button:checked:not(.flat):not(#_) { border-color: @pink-fill; }
 headerbar button:checked:not(.flat):not(#_), .titlebar button:checked:not(.flat):not(#_),
 toolbar button:checked:not(.flat):not(#_), actionbar button:checked:not(.flat):not(#_) {
   border-color: transparent;
@@ -303,7 +303,7 @@ button.suggested-action:backdrop:not(#_) {
 button.suggested-action:hover:not(#_), button.suggested-action:focus:hover:not(#_) {
   color: @pink;
   background-color: mix(@panel, @pink, 0.08);
-  border-color: @pink;
+  border-color: @pink-fill;
 }
 button.suggested-action:active:not(#_) { background-color: @press; }
 button.suggested-action.flat:not(#_) { border-color: transparent; background-color: transparent; }
@@ -363,7 +363,7 @@ headerbar.selection-mode:not(#_), .selection-mode headerbar:not(#_),
 .titlebar.selection-mode:not(#_), .selection-mode .titlebar:not(#_) {
   color: @pink;
   background: @panel image(@wash-pink);
-  border-color: @pink;
+  border-color: @pink-fill;
 }
 .selection-mode headerbar button:not(#_), headerbar.selection-mode button:not(#_) { color: @pink; }
 window.devel headerbar.titlebar:not(.selection-mode):not(#_) { background: @panel; }
@@ -380,7 +380,7 @@ headerbar separator.titlebutton:not(#_) { opacity: 0; }
 separator:not(#_), separator.sidebar:not(#_) { background-color: @line; }
 paned > separator:not(#_) { background-color: transparent; background-image: image(@line); }
 paned > separator.wide:not(#_) { background-color: @panel; background-image: image(@line), image(@line); }
-paned > separator:selected:not(#_) { background-image: image(@pink); }
+paned > separator:selected:not(#_) { background-image: image(@pink-fill); }
 
 /* A frame holds controls, a text view or a list, so it has a control's edge. */
 frame > border:not(#_), .frame:not(#_), calendar:not(#_) { border-color: @edge; }
@@ -405,7 +405,7 @@ menubar:not(#_), .menubar:not(#_) {
 menubar > menuitem:hover:not(#_), .menubar > menuitem:hover:not(#_) {
   color: @pink;
   background-color: @wash;
-  box-shadow: inset 0 -2px @pink;
+  box-shadow: inset 0 -2px @pink-fill;
 }
 menu:not(#_), .menu:not(#_), .context-menu:not(#_) {
   color: @ink;
@@ -465,7 +465,7 @@ popover.background.magnifier:not(#_) {
 .osd button:hover:not(#_), .app-notification button:hover:not(#_), button.osd:hover:not(#_) {
   color: @pink;
   background-color: @wash;
-  border-color: @pink;
+  border-color: @pink-fill;
 }
 
 /* An info bar is the GTK 4 banner: the page's own color, tinted by kind.
@@ -496,7 +496,7 @@ filechooser #pathbarbox:not(#_) { border-color: @line; background-color: @panel;
 .keycap:not(#_) { color: @ink; background-color: @panel; border-color: @line; }
 .rubberband:not(#_), rubberband:not(#_), treeview.view rubberband:not(#_),
 flowbox rubberband:not(#_), .content-view rubberband:not(#_) {
-  border: 1px solid @pink;
+  border: 1px solid @pink-fill;
   background-color: @wash-pink;
 }
 
@@ -512,14 +512,14 @@ combobox > box > button.combo:not(#_), .linked > combobox > box > button.combo:n
   border-color: @edge;
 }
 entry:focus:not(#_), spinbutton:focus:not(.vertical):not(#_), spinbutton.vertical entry:focus:not(#_) {
-  border-color: @pink;
-  box-shadow: inset 0 0 0 1px @pink;
+  border-color: @pink-fill;
+  box-shadow: inset 0 0 0 1px @pink-fill;
 }
 .linked:not(.vertical) > entry:focus + button:not(#_),
 .linked:not(.vertical) > entry:focus + entry:not(#_),
 .linked:not(.vertical) > spinbutton:focus + button:not(#_),
 .linked:not(.vertical) > entry:focus + combobox > box > button.combo:not(#_) {
-  border-left-color: @pink;
+  border-left-color: @pink-fill;
 }
 entry:disabled:not(#_), spinbutton:disabled:not(#_) {
   color: @dimmest;
@@ -544,9 +544,9 @@ entry.error:focus:not(#_), spinbutton.error:focus:not(#_),
 entry.warning:focus:not(#_), spinbutton.warning:focus:not(#_),
 entry.success:focus:not(#_), spinbutton.success:focus:not(#_),
 spinbutton.vertical.error entry:focus:not(#_), spinbutton.vertical.warning entry:focus:not(#_),
-spinbutton.vertical.success entry:focus:not(#_) { border-color: @pink; }
-entry progress:not(#_) { border-color: @pink; background-color: transparent; }
-treeview entry:not(#_), treeview entry.flat:not(#_) { background-color: @bg; border-color: @pink; }
+spinbutton.vertical.success entry:focus:not(#_) { border-color: @pink-fill; }
+entry progress:not(#_) { border-color: @pink-fill; background-color: transparent; }
+treeview entry:not(#_), treeview entry.flat:not(#_) { background-color: @bg; border-color: @pink-fill; }
 .entry-tag:not(#_) { color: @ink; background-color: @wash-strong; }
 
 /* === Toggles ==============================================================
@@ -592,19 +592,19 @@ switch slider:not(#_) {
 }
 /* On is already outlined in pink, so hover can't just turn the edge pink:
    it thickens it, and the cursor lightens. */
-switch:hover:not(#_) { box-shadow: inset 0 0 0 2px @pink; }
+switch:hover:not(#_) { box-shadow: inset 0 0 0 2px @pink-fill; }
 switch:hover slider:not(#_) { background-color: @muted; }
 
 switch:checked:not(#_) {
   color: @pink;
-  box-shadow: inset 0 0 0 1px @pink;
+  box-shadow: inset 0 0 0 1px @pink-fill;
   background-image: linear-gradient(currentColor, currentColor);
   background-size: 2px 10px;
   background-position: 11px center;
 }
-switch:checked:hover:not(#_) { box-shadow: inset 0 0 0 2px @pink; }
-switch:checked slider:not(#_) { color: @bg; background-color: @pink; }
-switch:checked:hover slider:not(#_) { background-color: mix(@pink, @ink, 0.25); }
+switch:checked:hover:not(#_) { box-shadow: inset 0 0 0 2px @pink-fill; }
+switch:checked slider:not(#_) { color: @bg; background-color: @pink-fill; }
+switch:checked:hover slider:not(#_) { background-color: mix(@pink-fill, @ink, 0.25); }
 
 switch:disabled:not(#_), switch:checked:disabled:not(#_) {
   color: @line;
@@ -622,12 +622,12 @@ check:not(#_), radio:not(#_) {
   background-image: none;
   border-color: @muted;
 }
-check:hover:not(#_), radio:hover:not(#_) { border-color: @pink; }
+check:hover:not(#_), radio:hover:not(#_) { border-color: @pink-fill; }
 check:checked:not(#_), check:indeterminate:not(#_),
 radio:checked:not(#_), radio:indeterminate:not(#_) {
   color: @bg;
-  background-color: @pink;
-  border-color: @pink;
+  background-color: @pink-fill;
+  border-color: @pink-fill;
 }
 check:disabled:not(#_), radio:disabled:not(#_) { border-color: @line; }
 check:checked:disabled:not(#_), radio:checked:disabled:not(#_),
@@ -643,7 +643,7 @@ check:indeterminate:disabled:not(#_), radio:indeterminate:disabled:not(#_) {
 }
 .view.content-view.check:checked:not(list):not(#_), .content-view:not(list) check:checked:not(#_) {
   color: @bg;
-  background-color: @pink;
+  background-color: @pink-fill;
 }
 
 scale trough:not(#_), scale fill:not(#_), progressbar trough:not(#_) {
@@ -651,9 +651,9 @@ scale trough:not(#_), scale fill:not(#_), progressbar trough:not(#_) {
   border-color: @line;
 }
 scale highlight:not(#_), progressbar progress:not(#_) {
-  background-color: @pink;
+  background-color: @pink-fill;
   background-image: none;
-  border-color: @pink;
+  border-color: @pink-fill;
 }
 scale fill:not(#_) { background-color: @dimmest; border-color: @dimmest; }
 scale slider:not(#_),
@@ -676,22 +676,22 @@ scale.vertical.marks-after:not(.marks-before) slider:not(#_) {
   min-height: 10px;
   margin: -5px -8px;
 }
-scale slider:hover:not(#_), scale slider:active:not(#_) { background-color: @pink; }
+scale slider:hover:not(#_), scale slider:active:not(#_) { background-color: @pink-fill; }
 scale slider:disabled:not(#_), scale highlight:disabled:not(#_) { background-color: @dimmest; border-color: @dimmest; }
 progressbar.horizontal trough:not(#_), progressbar.horizontal progress:not(#_) { min-height: 6px; }
 progressbar.vertical trough:not(#_), progressbar.vertical progress:not(#_) { min-width: 6px; }
 progressbar:not(#_) { color: @muted; }
-treeview.view.progressbar:not(#_) { background-color: @pink; background-image: none; }
+treeview.view.progressbar:not(#_) { background-color: @pink-fill; background-image: none; }
 treeview.view.trough:not(#_) { background-color: @line; }
 
 levelbar trough:not(#_) { background-color: @panel; border-color: @line; }
 levelbar block:not(#_) { border-color: transparent; }
 levelbar block.filled:not(#_), levelbar block.high:not(#_), levelbar block:not(.empty):not(#_) {
-  background-color: @pink;
-  border-color: @pink;
+  background-color: @pink-fill;
+  border-color: @pink-fill;
 }
 levelbar block.low:not(#_) { background-color: @diff-del; border-color: @diff-del; }
-levelbar block.full:not(#_) { background-color: @pink; border-color: @pink; }
+levelbar block.full:not(#_) { background-color: @pink-fill; border-color: @pink-fill; }
 levelbar block.empty:not(#_) { background-color: @line; border-color: @line; }
 
 expander title > arrow:hover:not(#_), treeview.view.expander:hover:not(#_) { color: @pink; }
@@ -716,7 +716,7 @@ treeview.view acceleditor > label:not(#_) { background-color: @wash-pink; }
 scrollbar:not(#_) { background-color: transparent; border-color: transparent; }
 scrollbar slider:not(#_) { background-color: @dimmest; }
 scrollbar slider:hover:not(#_) { background-color: @muted; }
-scrollbar slider:hover:active:not(#_), scrollbar slider:active:not(#_) { background-color: @pink; }
+scrollbar slider:hover:active:not(#_), scrollbar slider:active:not(#_) { background-color: @pink-fill; }
 scrollbar.overlay-indicator:not(.dragging):not(.hovering) slider:not(#_) {
   background-color: @muted;
   border-color: transparent;
@@ -749,9 +749,9 @@ calendar.header:not(#_) { border-color: @line; }
 calendar.button:hover:not(#_) { color: @pink; }
 
 colorswatch overlay:not(#_) { border-color: @line; }
-colorswatch overlay:hover:not(#_) { border-color: @pink; }
+colorswatch overlay:hover:not(#_) { border-color: @pink-fill; }
 
-button.emoji-section:checked:not(#_) { border-color: @pink; }
+button.emoji-section:checked:not(#_) { border-color: @pink-fill; }
 button.emoji-section:hover:not(#_) { border-color: @wash-strong; }
 popover.emoji-picker .emoji :hover:not(#_), popover.emoji-completion .emoji:hover:not(#_) {
   background-color: @wash;

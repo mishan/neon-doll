@@ -68,7 +68,7 @@
     frosted: Medium,
     gaps: (0, 8),
     active_hint: 2,
-    window_hint: Some("#B80061FF"),
+    window_hint: Some("#D6007AFF"),
     frosted_windows: false,
     frosted_system_interface: false,
     frosted_panel: false,

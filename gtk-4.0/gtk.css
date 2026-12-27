@@ -30,6 +30,7 @@
   --muted:           #9c93ab;
   --dimmest:         #6f6880;
   --pink:            #ff2d95;
+  --pink-fill:       #ff2d95;
   --purple:          #b48cff;
   --code-string:     #e5c07b;
   --diff-add:        #7ee787;
@@ -66,6 +67,7 @@
     --muted:           #5f5670;
     --dimmest:         #8d84a0;
     --pink:            #b80061;
+    --pink-fill:       #d6007a;
     --purple:          #6a3fd0;
     --code-string:     #8a6100;
     --diff-add:        #1d7630;
@@ -102,7 +104,7 @@
    slot for, is put back by hand below: links and the suggested action. */
 
 :root {
-  --accent-bg-color: var(--pink);
+  --accent-bg-color: var(--pink-fill);
   --accent-fg-color: var(--bg);
   --accent-color:    var(--pink);
 
@@ -193,7 +195,7 @@
 @define-color dialog_bg_color #0f0d14;
 @define-color dialog_fg_color #ebe6f0;
 @media (prefers-color-scheme: light) {
-  @define-color accent_bg_color #b80061;
+  @define-color accent_bg_color #d6007a;
   @define-color accent_fg_color #f7f4fa;
   @define-color accent_color #b80061;
   @define-color destructive_bg_color #b02418;
@@ -254,7 +256,7 @@ window.background.desktopwindow { background-image: none; }
    that's the one you're in. The transparent spread is not
    decoration: GTK sizes the resize handles from the shadow's extent. */
 window.csd {
-  outline: 1px solid var(--pink);
+  outline: 1px solid var(--pink-fill);
   outline-offset: -1px;
   box-shadow: 0 0 0 12px transparent;
 }
@@ -321,12 +323,12 @@ label:disabled, button:disabled, row:disabled, entry:disabled,
    Everything pink below is "you are here": the caret, the selection, the
    focused widget, the current row, the checked toggle, the current tab. */
 
-* { caret-color: var(--pink); -gtk-secondary-caret-color: var(--purple); }
+* { caret-color: var(--pink-fill); -gtk-secondary-caret-color: var(--purple); }
 
 selection, selection:focus-within { background-color: var(--select-pink); color: var(--ink); }
 
 *:focus:focus-visible, *:focus-within:focus-visible {
-  outline-color: var(--pink);
+  outline-color: var(--pink-fill);
 }
 
 /* The rail. A selected row carries a fuchsia bar on its left. */
@@ -334,32 +336,32 @@ row:selected, listview > row:selected, columnview > listview > row:selected,
 gridview > child:selected, flowboxchild:selected {
   background-color: var(--wash-pink);
   background-image: none;
-  box-shadow: inset 2px 0 var(--pink);
+  box-shadow: inset 2px 0 var(--pink-fill);
   color: var(--ink);
 }
 row:selected:dir(rtl), listview > row:selected:dir(rtl), columnview > listview > row:selected:dir(rtl),
-gridview > child:selected:dir(rtl), flowboxchild:selected:dir(rtl) { box-shadow: inset -2px 0 var(--pink); }
+gridview > child:selected:dir(rtl), flowboxchild:selected:dir(rtl) { box-shadow: inset -2px 0 var(--pink-fill); }
 .navigation-sidebar row:selected,
 .navigation-sidebar row.activatable:selected:hover,
 .navigation-sidebar row.activatable:selected:active,
 .navigation-sidebar child:selected {
   background-color: var(--wash-pink);
-  box-shadow: inset 3px 0 var(--pink);
+  box-shadow: inset 3px 0 var(--pink-fill);
   color: var(--pink);
 }
 .navigation-sidebar row:selected:dir(rtl),
 .navigation-sidebar row.activatable:selected:hover:dir(rtl),
 .navigation-sidebar row.activatable:selected:active:dir(rtl),
-.navigation-sidebar child:selected:dir(rtl) { box-shadow: inset -3px 0 var(--pink); }
+.navigation-sidebar child:selected:dir(rtl) { box-shadow: inset -3px 0 var(--pink-fill); }
 .navigation-sidebar row:selected image { color: var(--pink); }
 
 tabbar tab:selected, tabbar tab:selected:hover, tabbar tab:selected:active {
   background-color: var(--bg);
-  box-shadow: inset 0 2px var(--pink), 1px 0 var(--line), -1px 0 var(--line);
+  box-shadow: inset 0 2px var(--pink-fill), 1px 0 var(--line), -1px 0 var(--line);
   color: var(--ink);
 }
 tabbar tab { color: var(--muted); }
-tabbar tab indicator, tabbar tabbox > revealer > indicator { background: var(--pink); }
+tabbar tab indicator, tabbar tabbox > revealer > indicator { background: var(--pink-fill); }
 
 viewswitcher button:checked, stackswitcher button:checked,
 toggle-group > toggle:checked, .linked > button:checked {
@@ -370,10 +372,10 @@ toggle-group > toggle { font-family: var(--monospace-font-family); font-weight: 
 
 notebook > header > tabs > tab { color: var(--muted); }
 notebook > header > tabs > tab:checked { color: var(--ink); }
-notebook > header.top > tabs > tab:checked { box-shadow: inset 0 2px var(--pink); }
-notebook > header.bottom > tabs > tab:checked { box-shadow: inset 0 -2px var(--pink); }
-notebook > header.left > tabs > tab:checked { box-shadow: inset 2px 0 var(--pink); }
-notebook > header.right > tabs > tab:checked { box-shadow: inset -2px 0 var(--pink); }
+notebook > header.top > tabs > tab:checked { box-shadow: inset 0 2px var(--pink-fill); }
+notebook > header.bottom > tabs > tab:checked { box-shadow: inset 0 -2px var(--pink-fill); }
+notebook > header.left > tabs > tab:checked { box-shadow: inset 2px 0 var(--pink-fill); }
+notebook > header.right > tabs > tab:checked { box-shadow: inset -2px 0 var(--pink-fill); }
 
 /* === Hover and focus are one state ========================================
    A pointer resting on something is a position too, so hover goes pink,
@@ -387,7 +389,7 @@ button, menubutton > button, splitbutton > button, dropdown > button {
   box-shadow: inset 0 0 0 1px var(--edge);
   color: var(--ink);
 }
-button:checked { box-shadow: inset 0 0 0 1px var(--pink); }
+button:checked { box-shadow: inset 0 0 0 1px var(--pink-fill); }
 button.flat, headerbar button:not(.suggested-action):not(.destructive-action),
 .toolbar button, actionbar button, popover button.model, windowcontrols > button,
 tabbar tab button, button.sidebar-button, entry > image, row button.flat,
@@ -409,7 +411,7 @@ popover.menu list > row:hover, tabbar tab:hover {
   color: var(--pink);
 }
 button:hover:not(.flat):not(.image-button), button:focus:focus-visible:not(.flat) {
-  box-shadow: inset 0 0 0 1px var(--pink);
+  box-shadow: inset 0 0 0 1px var(--pink-fill);
 }
 button:active, button.keyboard-activating, row.activatable:active,
 popover.menu modelbutton:active {
@@ -437,7 +439,7 @@ button.suggested-action, button.suggested-action:checked {
 }
 button.suggested-action:hover, button.suggested-action:focus:focus-visible {
   background-color: color-mix(in srgb, var(--pink) 8%, var(--panel));
-  box-shadow: inset 0 0 0 1px var(--pink);
+  box-shadow: inset 0 0 0 1px var(--pink-fill);
   color: var(--pink);
 }
 button.destructive-action {
@@ -475,7 +477,7 @@ button.accent-button:focus:focus-visible:not(.flat) {
 }
 button.accent-button:checked:not(.flat),
 button.accent-button:checked:focus:focus-visible:not(.flat) { box-shadow: 0 0 0 3px var(--accent-bg-color); }
-button.accent-button:focus:focus-visible:not(.flat) { outline: 2px solid var(--pink); outline-offset: 4px; }
+button.accent-button:focus:focus-visible:not(.flat) { outline: 2px solid var(--pink-fill); outline-offset: 4px; }
 
 /* === Surfaces =============================================================
    A panel on the page, with a --line edge; a card, boxed list or frame, which
@@ -553,7 +555,7 @@ entry, spinbutton, searchbar entry, dropdown > button {
   color: var(--ink);
 }
 entry:focus-within, spinbutton:focus-within {
-  outline: 2px solid var(--pink);
+  outline: 2px solid var(--pink-fill);
   outline-offset: -1px;
 }
 /* A text view in a frame is a field, and takes the ring inside the frame,
@@ -561,7 +563,7 @@ entry:focus-within, spinbutton:focus-within {
    which shows where it is by its caret alone. */
 frame > textview:focus-within, scrolledwindow.frame > textview:focus-within,
 frame > scrolledwindow > textview:focus-within {
-  outline: 2px solid var(--pink);
+  outline: 2px solid var(--pink-fill);
   outline-offset: -2px;
 }
 entry placeholder, text placeholder { color: var(--muted); opacity: 1; }
@@ -609,23 +611,23 @@ switch > slider {
 }
 /* On is already outlined in pink, so hover can't just turn the edge pink:
    it thickens it, and the cursor lightens. */
-switch:hover, switch:focus:focus-visible { box-shadow: inset 0 0 0 2px var(--pink); }
+switch:hover, switch:focus:focus-visible { box-shadow: inset 0 0 0 2px var(--pink-fill); }
 switch:hover > slider { background-color: var(--muted); }
 
 switch:checked {
   color: var(--pink);
-  box-shadow: inset 0 0 0 1px var(--pink);
+  box-shadow: inset 0 0 0 1px var(--pink-fill);
   background-image: linear-gradient(currentColor, currentColor);
   background-size: 2px 10px;
   background-position: 11px center;
 }
 switch:checked > slider {
   color: var(--bg);
-  background-color: var(--pink);
+  background-color: var(--pink-fill);
 }
-switch:checked:hover > slider { background-color: color-mix(in srgb, var(--pink) 75%, var(--ink)); }
+switch:checked:hover > slider { background-color: color-mix(in srgb, var(--pink-fill) 75%, var(--ink)); }
 
-switch:checked:hover, switch:checked:focus:focus-visible { box-shadow: inset 0 0 0 2px var(--pink); }
+switch:checked:hover, switch:checked:focus:focus-visible { box-shadow: inset 0 0 0 2px var(--pink-fill); }
 
 switch:disabled {
   filter: none;
@@ -645,9 +647,9 @@ check, radio {
   background-color: transparent;
   box-shadow: inset 0 0 0 1px var(--muted);
 }
-check:hover, radio:hover { box-shadow: inset 0 0 0 1px var(--pink); }
+check:hover, radio:hover { box-shadow: inset 0 0 0 1px var(--pink-fill); }
 check:checked, check:indeterminate, radio:checked, radio:indeterminate {
-  background-color: var(--pink);
+  background-color: var(--pink-fill);
   color: var(--bg);
   box-shadow: none;
 }
@@ -678,18 +680,18 @@ scale.marks-before > trough > slider, scale.marks-after > trough > slider {
 }
 scale.vertical > trough > slider { min-width: 18px; min-height: 10px; margin: 0 -8px; }
 levelbar > trough > block.low { background-color: var(--diff-del); }
-levelbar > trough > block.high, levelbar > trough > block.full { background-color: var(--pink); }
+levelbar > trough > block.high, levelbar > trough > block.full { background-color: var(--pink-fill); }
 
 /* === Apps' own state cues ================================================
    The reset above takes every box-shadow, at a priority no app can beat, so
    these put back the ones apps mark state with. */
 
-button.background-preview-button:checked:not(.flat) { box-shadow: 0 0 0 3px var(--pink); }
-button.background-preview-button:focus:focus-visible { outline: 2px solid var(--pink); outline-offset: 4px; }
+button.background-preview-button:checked:not(.flat) { box-shadow: 0 0 0 3px var(--pink-fill); }
+button.background-preview-button:focus:focus-visible { outline: 2px solid var(--pink-fill); outline-offset: 4px; }
 monthcell { box-shadow: 0 -1px var(--border-color), var(--offset) 0 var(--border-color); }
 themeselector checkbutton { box-shadow: inset 0 0 0 1px var(--edge); }
-themeselector checkbutton:checked { box-shadow: inset 0 0 0 2px var(--pink); }
-button.palette.selected:not(.flat) { box-shadow: 0 0 0 2px var(--pink); }
+themeselector checkbutton:checked { box-shadow: inset 0 0 0 2px var(--pink-fill); }
+button.palette.selected:not(.flat) { box-shadow: 0 0 0 2px var(--pink-fill); }
 wheel > button.playing { background-color: var(--accent-bg-color); color: var(--accent-fg-color); }
 
 /* === Scrollbars =========================================================== */
@@ -699,7 +701,7 @@ scrollbar > range > trough > slider {
   outline: none;
 }
 scrollbar > range > trough > slider:hover { background-color: var(--muted); }
-scrollbar > range > trough > slider:active { background-color: var(--pink); }
+scrollbar > range > trough > slider:active { background-color: var(--pink-fill); }
 scrollbar.hovering > range > trough, scrollbar:not(.overlay-indicator) > range > trough {
   background-color: transparent;
 }
@@ -718,6 +720,7 @@ statuspage .icon { color: var(--dimmest); }
   :root {
     --line:        var(--muted);
     --edge:        var(--ink);
+    --pink-fill:   var(--pink);
     --grid:        transparent;
   }
   selection, selection:focus-within { background-color: var(--pink); color: var(--bg); }

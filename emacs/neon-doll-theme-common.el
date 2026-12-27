@@ -62,7 +62,7 @@
     `(
       ;; --- base -------------------------------------------------------------
       (default ((t (:foreground ,.ink :background ,.bg))))
-      (cursor ((t (:background ,.pink))))
+      (cursor ((t (:background ,.pink-fill))))
       (fringe ((t (:foreground ,.dimmest :background ,.bg))))
       (region ((t (:background ,.select :distant-foreground ,.ink :extend t))))
       (secondary-selection ((t (:background ,.press :extend t))))
@@ -97,7 +97,7 @@
       ;; --- mode line, header line, tabs --------------------------------------
       ;; A panel with a line edge; the active one carries the fuchsia rail,
       ;; laid across the top as the current tab's is.
-      (mode-line ((t (:foreground ,.ink :background ,.panel :overline ,.pink
+      (mode-line ((t (:foreground ,.ink :background ,.panel :overline ,.pink-fill
                       :box (:line-width (1 . 3) :color ,.panel)))))
       (mode-line-active ((t (:inherit mode-line))))
       (mode-line-inactive ((t (:foreground ,.muted :background ,.panel :overline ,.line
@@ -109,13 +109,13 @@
                         :box (:line-width (1 . 3) :color ,.panel)))))
       (header-line-highlight ((t (:foreground ,.pink))))
       (tab-bar ((t (:foreground ,.muted :background ,.panel))))
-      (tab-bar-tab ((t (:foreground ,.ink :background ,.bg :overline ,.pink
+      (tab-bar-tab ((t (:foreground ,.ink :background ,.bg :overline ,.pink-fill
                         :box (:line-width (6 . 3) :color ,.bg)))))
       (tab-bar-tab-inactive ((t (:foreground ,.muted :background ,.panel
                                  :box (:line-width (6 . 3) :color ,.panel)))))
       (tab-line ((t (:foreground ,.muted :background ,.panel))))
       (tab-line-tab ((t (:inherit tab-line))))
-      (tab-line-tab-current ((t (:foreground ,.ink :background ,.bg :overline ,.pink))))
+      (tab-line-tab-current ((t (:foreground ,.ink :background ,.bg :overline ,.pink-fill))))
       (tab-line-tab-inactive ((t (:foreground ,.muted :background ,.panel))))
       (tab-line-highlight ((t (:foreground ,.pink))))
 

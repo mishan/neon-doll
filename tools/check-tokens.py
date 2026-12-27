@@ -7,7 +7,7 @@ part of this repo.
 Every custom property the two stylesheets both define must have the same
 value. Tokens only one side has are fine: the desktop needs a few the site
 does not (--select-pink, --press), and most of the site's type and layout
-tokens mean nothing to GTK. DEPARTS lists the ones that differ on purpose.
+tokens mean nothing to GTK.
 
     tools/check-tokens.py path/to/system.css
 """
@@ -22,9 +22,6 @@ if len(sys.argv) != 2:
     sys.exit(__doc__.strip())
 SITE = Path(sys.argv[1])
 
-# Windows need panels that stand off the page, and paper quieter than them.
-DEPARTS = {"--panel", "--grid"}
-
 DECL = re.compile(r"(--[a-z0-9-]+)\s*:\s*([^;]+);")
 
 
@@ -37,7 +34,7 @@ def tokens(path):
 
 
 site, gtk = tokens(SITE), tokens(GTK)
-shared = sorted((site.keys() & gtk.keys()) - DEPARTS)
+shared = sorted(site.keys() & gtk.keys())
 drift = [(n, site[n], gtk[n]) for n in shared if site[n] != gtk[n]]
 
 for name, want, got in drift:

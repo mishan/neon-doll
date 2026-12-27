@@ -53,6 +53,7 @@
     (muted . "#9c93ab")
     (dimmest . "#6f6880")
     (pink . "#ff2d95")
+    (pink-fill . "#ff2d95")
     (purple . "#b48cff")
     (string . "#e5c07b")
     (add . "#7ee787")

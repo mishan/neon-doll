@@ -43,7 +43,7 @@ OUT = ROOT / "firefox"
 VERSION = "0.1.0"
 ADDON_ID = "neon-doll@mishan.github.io"
 
-CORE = ("bg", "panel", "line", "edge", "ink", "muted", "dimmest", "pink", "purple")
+CORE = ("bg", "panel", "line", "edge", "ink", "muted", "dimmest", "pink", "pink-fill", "purple")
 PALETTES = {
     v: {**{k: tokens.palette(v)[k] for k in CORE}, "grid": tokens.tint(v, "grid")}
     for v in tokens.VARIANTS
@@ -95,8 +95,8 @@ def theme(variant, p):
             "tab_background_separator": p["line"],
             "tab_selected": p["panel"],
             "tab_text": p["pink"],
-            "tab_line": p["pink"],
-            "tab_loading": p["pink"],
+            "tab_line": p["pink-fill"],
+            "tab_loading": p["pink-fill"],
             "toolbar": p["panel"],
             "toolbar_text": p["ink"],
             "bookmark_text": p["ink"],
@@ -112,7 +112,7 @@ def theme(variant, p):
             "toolbar_field_border": p["edge"],
             "toolbar_field_focus": p["bg"],
             "toolbar_field_text_focus": p["ink"],
-            "toolbar_field_border_focus": p["pink"],
+            "toolbar_field_border_focus": p["pink-fill"],
             "toolbar_field_highlight": rgba(p["pink"], 0.30),
             "toolbar_field_highlight_text": p["ink"],
             "popup": p["panel"],

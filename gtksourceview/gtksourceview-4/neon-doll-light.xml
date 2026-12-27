@@ -36,6 +36,7 @@
   <color name="muted"        value="#5f5670"/>
   <color name="dimmest"      value="#8d84a0"/>
   <color name="pink"         value="#b80061"/>
+  <color name="pink-fill"    value="#d6007a"/>
   <color name="purple"       value="#6a3fd0"/>
   <color name="cyan"         value="#1d6a76"/>
   <color name="string"       value="#8a6100"/>
@@ -56,7 +57,7 @@
   <style name="text"                  foreground="ink" background="bg"/>
   <style name="selection"             foreground="ink" background="select"/>
   <style name="selection-unfocused"   foreground="ink" background="press"/>
-  <style name="cursor"                foreground="pink"/>
+  <style name="cursor"                foreground="pink-fill"/>
   <style name="secondary-cursor"      foreground="purple"/>
   <style name="current-line"          background="wash"/>
   <style name="line-numbers"          foreground="dimmest" background="bg"/>

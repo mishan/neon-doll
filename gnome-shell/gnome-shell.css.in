@@ -96,7 +96,7 @@ stage { color: @ink@; }
 #panel.login-screen .panel-button:active, #panel.login-screen .panel-button:checked {
   color: @pink@;
   background-color: @wash_pink@;
-  box-shadow: inset 0 -2px 0 0 @pink@ !important;
+  box-shadow: inset 0 -2px 0 0 @pink_fill@ !important;
 }
 
 /* The clock draws its state on the inner label, not the button. */
@@ -114,7 +114,7 @@ stage { color: @ink@; }
 #panel .panel-button.clock-display:active .clock, #panel .panel-button.clock-display:checked .clock,
 #panel:overview .panel-button.clock-display:active .clock, #panel:overview .panel-button.clock-display:checked .clock {
   background-color: @wash_pink@;
-  box-shadow: inset 0 -2px 0 0 @pink@ !important;
+  box-shadow: inset 0 -2px 0 0 @pink_fill@ !important;
 }
 #panel .panel-button.clock-display:active, #panel .panel-button.clock-display:checked,
 #panel:overview .panel-button.clock-display:active, #panel:overview .panel-button.clock-display:checked {
@@ -124,7 +124,7 @@ stage { color: @ink@; }
 /* The workspace dots: the current one is the wide one, at full opacity. */
 #panel .panel-button#panelActivities .workspace-dot,
 #panel:overview .panel-button#panelActivities .workspace-dot {
-  background-color: @pink@;
+  background-color: @pink_fill@;
 }
 
 #panel .panel-button.screen-recording-indicator,
@@ -159,18 +159,18 @@ stage { color: @ink@; }
 @button|:hover :focus :focus:hover@ {
   color: @pink@;
   background-color: @wash@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
-@button|:focus :focus:hover@ { box-shadow: inset 0 0 0 2px @pink@ !important; }
+@button|:focus :focus:hover@ { box-shadow: inset 0 0 0 2px @pink_fill@ !important; }
 @button|:active :active:hover :active:focus :selected :selected:hover :selected:focus@ {
   color: @pink@;
   background-color: @press@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 @button|:checked :checked:hover :checked:active :checked:focus@ {
   color: @pink@;
   background-color: @wash_pink@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 @button|:insensitive@ {
   color: @dimmest@;
@@ -188,13 +188,13 @@ stage { color: @ink@; }
 @default|:hover :focus :focus:hover@ {
   color: @pink@;
   background-color: @wash_pink@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
-@default|:focus :focus:hover@ { box-shadow: inset 0 0 0 2px @pink@ !important; }
+@default|:focus :focus:hover@ { box-shadow: inset 0 0 0 2px @pink_fill@ !important; }
 @default|:active :active:hover :active:focus@ {
   color: @pink@;
   background-color: @press@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 @default|:insensitive@ {
   color: @dimmest@;
@@ -255,7 +255,7 @@ StEntry:hover, .search-entry:hover,
   color: @ink@;
   background-color: @panel@;
   box-shadow: inset 0 0 0 1px @edge@ !important;
-  caret-color: @pink@;
+  caret-color: @pink_fill@;
   selection-background-color: @select_pink@;
   selected-color: @ink@;
 }
@@ -264,7 +264,7 @@ StEntry:focus, .search-entry:focus,
 .login-dialog .login-dialog-prompt-entry:focus, .unlock-dialog .login-dialog-prompt-entry:focus {
   color: @ink@;
   background-color: @panel@;
-  box-shadow: inset 0 0 0 2px @pink@ !important;
+  box-shadow: inset 0 0 0 2px @pink_fill@ !important;
 }
 StEntry:insensitive, .search-entry:insensitive,
 .login-dialog .login-dialog-prompt-entry:insensitive,
@@ -312,7 +312,7 @@ StEntry StIcon.capslock-warning { warning-color: @string@; }
    it thickens it, and the cursor lightens. */
 .toggle-switch:hover, .popup-menu-item:focus .toggle-switch {
   background-color: @panel@;
-  box-shadow: inset 0 0 0 2px @pink@ !important;
+  box-shadow: inset 0 0 0 2px @pink_fill@ !important;
 }
 .toggle-switch:hover .handle, .popup-menu-item:focus .toggle-switch .handle {
   background-color: @muted@;
@@ -321,13 +321,13 @@ StEntry StIcon.capslock-warning { warning-color: @string@; }
 .toggle-switch:checked, .toggle-switch:checked:hover {
   background-color: @panel@;
   background-image: url("switch-track-on.svg");
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 .toggle-switch:checked:hover, .popup-menu-item:focus .toggle-switch:checked {
-  box-shadow: inset 0 0 0 2px @pink@ !important;
+  box-shadow: inset 0 0 0 2px @pink_fill@ !important;
 }
 .toggle-switch:checked .handle {
-  background-color: @pink@;
+  background-color: @pink_fill@;
   background-image: url("switch-grip-on.svg");
 }
 .toggle-switch:checked:hover .handle, .popup-menu-item:focus .toggle-switch:checked .handle {
@@ -351,12 +351,12 @@ StEntry StIcon.capslock-warning { warning-color: @string@; }
 }
 
 .check-box StIcon { border: 1px solid @muted@; color: transparent; }
-.check-box:hover StIcon { border-color: @pink@; }
-.check-box:active StIcon { border-color: @pink@; }
-.check-box:focus StBin { background-color: transparent; box-shadow: inset 0 0 0 2px @pink@ !important; }
+.check-box:hover StIcon { border-color: @pink_fill@; }
+.check-box:active StIcon { border-color: @pink_fill@; }
+.check-box:focus StBin { background-color: transparent; box-shadow: inset 0 0 0 2px @pink_fill@ !important; }
 .check-box:checked StIcon, .check-box:checked:hover StIcon, .check-box:checked:active StIcon {
-  background-color: @pink@;
-  border-color: @pink@;
+  background-color: @pink_fill@;
+  border-color: @pink_fill@;
   color: @on_fill@;
 }
 
@@ -364,14 +364,14 @@ StEntry StIcon.capslock-warning { warning-color: @string@; }
   color: @ink@;
   -barlevel-height: 4px;
   -barlevel-background-color: @line@;
-  -barlevel-active-background-color: @pink@;
+  -barlevel-active-background-color: @pink_fill@;
   -barlevel-overdrive-color: @del@;
 }
 .slider:hover { color: @pink@; }
 
 StScrollBar > .vhandle, StScrollBar > .hhandle { background-color: @dimmest@; }
 StScrollBar > .vhandle:hover, StScrollBar > .hhandle:hover { background-color: @muted@; }
-StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color: @pink@; }
+StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color: @pink_fill@; }
 
 /* === Popup menus ==========================================================
    A panel with a hairline edge. A hovered item goes pink; the open submenu
@@ -430,19 +430,19 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .quick-toggle-has-menu .quick-toggle-menu-button:focus {
   color: @pink@;
   background-color: @wash@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 .quick-toggle:focus:hover, .quick-toggle-has-menu .quick-toggle-menu-button:focus:hover {
   color: @pink@;
   background-color: @wash@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 /* Focus doubles the edge, as on every other button, so it isn't mistaken
    for the pointer resting there. */
 .quick-toggle:focus, .quick-toggle:focus:hover,
 .quick-toggle-has-menu .quick-toggle-menu-button:focus,
 .quick-toggle-has-menu .quick-toggle-menu-button:focus:hover {
-  box-shadow: inset 0 0 0 2px @pink@ !important;
+  box-shadow: inset 0 0 0 2px @pink_fill@ !important;
 }
 .quick-toggle:active, .quick-toggle-has-menu .quick-toggle-menu-button:active,
 .quick-toggle:active:hover, .quick-toggle:active:focus,
@@ -457,7 +457,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .quick-toggle:active:hover:checked, .quick-toggle:active:focus:checked {
   color: @pink@;
   background-color: @wash_pink@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 .quick-toggle-has-menu .quick-toggle-menu-button:checked,
 .quick-toggle-has-menu .quick-toggle-menu-button:checked:hover,
@@ -475,14 +475,14 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .quick-toggle-has-menu .quick-toggle-menu-button:checked:focus,
 .quick-toggle-has-menu .quick-toggle-menu-button:checked:focus:hover,
 .quick-toggle-has-menu .quick-toggle-menu-button:checked:active:focus {
-  box-shadow: inset 0 0 0 2px @pink@ !important;
+  box-shadow: inset 0 0 0 2px @pink_fill@ !important;
 }
 .quick-toggle:insensitive:checked, .quick-toggle:insensitive {
   color: @dimmest@;
   background-color: transparent;
 }
 .quick-toggle-has-menu .quick-toggle-separator { background-color: @line@; }
-.quick-toggle-has-menu:checked .quick-toggle-separator { background-color: @pink@; }
+.quick-toggle-has-menu:checked .quick-toggle-separator { background-color: @pink_fill@; }
 .quick-toggle .quick-toggle-subtitle { color: @muted@; }
 .quick-toggle:checked .quick-toggle-subtitle { color: @pink@; }
 
@@ -495,12 +495,12 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .keyboard-brightness-level .button:active:focus:checked {
   color: @pink@;
   background-color: @wash_pink@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 
 .quick-slider .slider-bin:focus, .quick-slider .slider-bin:focus:hover {
   background-color: transparent;
-  box-shadow: inset 0 0 0 2px @pink@ !important;
+  box-shadow: inset 0 0 0 2px @pink_fill@ !important;
 }
 
 /* The expanded menu under a toggle: the page again, inside the panel. */
@@ -549,14 +549,14 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
   /* Opaque: a notification banner floats over windows, and a translucent
      wash let them show through it on hover. */
   background-color: @panel_hover@;
-  border-color: @pink@ !important;
+  border-color: @pink_fill@ !important;
   box-shadow: none !important;
 }
 .datemenu-today-button:focus, .events-button:focus, .world-clocks-button:focus,
 .weather-button:focus, .message:focus,
 .datemenu-today-button:focus:hover, .events-button:focus:hover,
 .world-clocks-button:focus:hover, .weather-button:focus:hover, .message:focus:hover {
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 .datemenu-today-button:active, .events-button:active, .world-clocks-button:active,
 .weather-button:active, .message:active,
@@ -611,7 +611,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .calendar .calendar-day:selected:focus {
   color: @pink@;
   background-color: @wash_pink@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 .calendar .calendar-day.calendar-today, .calendar .calendar-day.calendar-today:hover,
 .calendar .calendar-day.calendar-today:focus, .calendar .calendar-day.calendar-today:focus:hover,
@@ -621,7 +621,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
   background-color: @wash_pink@;
 }
 .calendar .calendar-day.calendar-today:selected {
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 .calendar .calendar-day.calendar-today:insensitive { color: @dimmest@ !important; background-color: transparent; }
 .calendar .calendar-week-number { color: @muted@; background-color: transparent; }
@@ -672,16 +672,16 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 }
 .osd-window .level {
   -barlevel-background-color: @line@;
-  -barlevel-active-background-color: @pink@;
+  -barlevel-active-background-color: @pink_fill@;
   -barlevel-overdrive-color: @del@;
 }
 .osd-monitor-label, .osd-break-countdown-label {
   color: @pink@;
   background-color: @osd_bg@;
-  border: 1px solid @pink@;
+  border: 1px solid @pink_fill@;
 }
 .ws-switcher-indicator { background-color: @dimmest@; }
-.ws-switcher-indicator:active { background-color: @pink@; }
+.ws-switcher-indicator:active { background-color: @pink_fill@; }
 
 .switcher-list .item-box { color: @ink@; background-color: transparent; }
 .switcher-list .item-box:hover {
@@ -691,7 +691,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .switcher-list .item-box:focus, .switcher-list .item-box:focus:hover {
   color: @pink@;
   background-color: @wash@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 .switcher-list .item-box:active, .switcher-list .item-box:active:hover,
 .switcher-list .item-box:active:focus {
@@ -703,16 +703,16 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .switcher-list .item-box:highlighted, .switcher-list .item-box:checked {
   color: @pink@;
   background-color: @wash_pink@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 .switcher-list .item-box:drop {
   background-color: @wash_pink@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 .switcher-list .separator { background-color: @line@; }
 .switcher-arrow { border-color: @muted@; color: @muted@; }
-.switcher-arrow:highlighted { border-color: @pink@; color: @pink@; }
-.cycler-highlight { border: 3px solid @pink@; }
+.switcher-arrow:highlighted { border-color: @pink_fill@; color: @pink@; }
+.cycler-highlight { border: 3px solid @pink_fill@; }
 
 /* === Overview ============================================================= */
 
@@ -728,7 +728,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
   background-color: @panel@;
   border: 1px solid @edge@;
 }
-.window-close:hover { color: @pink@; border-color: @pink@; background-color: @panel@; }
+.window-close:hover { color: @pink@; border-color: @pink_fill@; background-color: @panel@; }
 .window-close:active { color: @pink@; background-color: @wash_pink@; }
 
 #dash .dash-background {
@@ -756,7 +756,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 #dash .dash-item-container .grid-search-result:focus .overview-icon:hover {
   color: @pink@;
   background-color: @wash@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 #dash .dash-item-container .show-apps:active .overview-icon,
 #dash .dash-item-container .overview-tile:active .overview-icon,
@@ -797,7 +797,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .app-folder-dialog .overview-tile:focus:hover, .app-folder-dialog .grid-search-result:focus:hover {
   color: @pink@;
   background-color: @wash@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 .overview-tile:active, .grid-search-result:active,
 .overview-tile:active:hover, .grid-search-result:active:hover,
@@ -815,12 +815,12 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .app-folder-dialog .overview-tile:highlighted, .app-folder-dialog .grid-search-result:highlighted {
   color: @pink@;
   background-color: @wash_pink@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 .overview-tile:drop, .grid-search-result:drop, .app-folder:drop,
 .app-folder-dialog .overview-tile:drop, .app-folder-dialog .grid-search-result:drop {
   background-color: @wash_pink@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 .overview-tile:insensitive, .grid-search-result:insensitive { color: @dimmest@; background-color: transparent; }
 
@@ -832,12 +832,12 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .app-folder:hover {
   color: @pink@;
   background-color: @panel@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 .app-folder:focus, .app-folder:focus:hover {
   color: @pink@;
   background-color: @panel@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 .app-folder:active, .app-folder:active:hover, .app-folder:active:focus {
   color: @pink@;
@@ -846,7 +846,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .app-folder:selected, .app-folder:highlighted, .app-folder:checked {
   color: @pink@;
   background-color: @wash_pink@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 
 .app-folder-dialog {
@@ -864,7 +864,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .page-navigation-arrow:hover > StIcon {
   color: @pink@;
   background-color: @wash@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 .app-folder-dialog .page-navigation-arrow:active, .page-navigation-arrow:active,
 .app-folder-dialog .page-navigation-arrow:active:focus, .page-navigation-arrow:active:focus {
@@ -872,7 +872,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
   background-color: @press@;
 }
 /* Only the current page is fully opaque; the shell fades the rest. */
-.page-indicator .page-indicator-icon { background-color: @pink@; }
+.page-indicator .page-indicator-icon { background-color: @pink_fill@; }
 .page-navigation-hint.dnd { background: @wash@; }
 .page-navigation-hint.next:ltr, .page-navigation-hint.previous:rtl,
 .page-navigation-hint.previous:ltr, .page-navigation-hint.next:rtl {
@@ -886,7 +886,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
   background-color: @panel@;
   border: 1px solid @line@;
 }
-.workspace-thumbnail-indicator { border: 2px solid @pink@; }
+.workspace-thumbnail-indicator { border: 2px solid @pink_fill@; }
 .workspace-animation { background-color: @bg@; }
 
 /* === Search =============================================================== */
@@ -906,7 +906,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .list-search-result:focus:hover, .search-provider-icon:focus:hover {
   color: @pink@;
   background-color: @wash@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 .list-search-result:active, .search-provider-icon:active,
 .list-search-result:active:hover, .search-provider-icon:active:hover,
@@ -921,11 +921,11 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .list-search-result:selected:hover, .search-provider-icon:selected:hover {
   color: @pink@;
   background-color: @wash_pink@;
-  box-shadow: inset 3px 0 0 0 @pink@ !important;
+  box-shadow: inset 3px 0 0 0 @pink_fill@ !important;
 }
 .list-search-result:drop, .search-provider-icon:drop {
   background-color: @wash_pink@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 .list-search-result:insensitive, .search-provider-icon:insensitive { color: @dimmest@; background-color: transparent; }
 .list-search-result .list-search-result-description { color: @muted@; }
@@ -964,7 +964,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .audio-device-selection-dialog .audio-selection-box .audio-selection-device:focus:hover {
   color: @pink@;
   background-color: @wash@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 .audio-device-selection-dialog .audio-selection-box .audio-selection-device:active,
 .audio-device-selection-dialog .audio-selection-box .audio-selection-device:active:hover,
@@ -978,7 +978,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .audio-device-selection-dialog .audio-selection-box .audio-selection-device:drop {
   color: @pink@;
   background-color: @wash_pink@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 
 /* === Lock screen ==========================================================
@@ -1026,7 +1026,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:hover {
   color: @pink@;
   background-color: @osd_bg@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
 .login-dialog .login-dialog-auth-list-item:selected, .login-dialog .login-dialog-auth-list-item:focus,
 .unlock-dialog .login-dialog-auth-list-item:selected, .unlock-dialog .login-dialog-auth-list-item:focus,
@@ -1037,7 +1037,7 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:focus:hover {
   color: @pink@;
   background-color: @osd_bg@;
-  box-shadow: inset 3px 0 0 0 @pink@ !important;
+  box-shadow: inset 3px 0 0 0 @pink_fill@ !important;
 }
 .login-dialog .login-dialog-auth-list-item:active:focus,
 .unlock-dialog .login-dialog-auth-list-item:active:focus,
@@ -1048,8 +1048,8 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 }
 .login-dialog-auth-list-item-title { color: @ink@; }
 .login-dialog-auth-list-item-subtitle { color: @muted@; }
-.login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item .login-dialog-timed-login-indicator { background-color: @pink@; }
-.login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:logged-in .user-icon { border-color: @pink@; }
+.login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item .login-dialog-timed-login-indicator { background-color: @pink_fill@; }
+.login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:logged-in .user-icon { border-color: @pink_fill@; }
 .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:logged-in .user-icon StIcon { background-color: @wash_pink@; }
 .login-dialog-not-listed-button { color: @muted@; background-color: transparent; }
 .login-dialog-not-listed-button:hover, .login-dialog-not-listed-button:focus,
@@ -1071,17 +1071,17 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .unlock-dialog-notification-count-text { color: @ink@; background-color: @wash_strong@; }
 #unlockDialogNotifications > .vhandle, #unlockDialogNotifications > .hhandle { background-color: @dimmest@; }
 #unlockDialogNotifications > .vhandle:hover, #unlockDialogNotifications > .hhandle:hover { background-color: @muted@; }
-#unlockDialogNotifications > .vhandle:active, #unlockDialogNotifications > .hhandle:active { background-color: @pink@; }
+#unlockDialogNotifications > .vhandle:active, #unlockDialogNotifications > .hhandle:active { background-color: @pink_fill@; }
 
 /* === Pointer, selection and tiling ======================================== */
 
 .ripple-box { background-color: @wash_pink@; }
 /* Locate Pointer: a ring. The -Hearts themes swap it for a heart. */
-.ripple-pointer-location { background-color: @wash_pink@; border: 2px solid @pink@; }
-.pie-timer { -pie-border-color: @pink@; -pie-background-color: @wash_pink@; }
-.magnifier-zoom-region { border-color: @pink@; }
-.select-area-rubberband { background-color: @wash_pink@; border: 1px solid @pink@; }
-.tile-preview { background-color: @wash_pink@; border: 1px solid @pink@; }
+.ripple-pointer-location { background-color: @wash_pink@; border: 2px solid @pink_fill@; }
+.pie-timer { -pie-border-color: @pink_fill@; -pie-background-color: @wash_pink@; }
+.magnifier-zoom-region { border-color: @pink_fill@; }
+.select-area-rubberband { background-color: @wash_pink@; border: 1px solid @pink_fill@; }
+.tile-preview { background-color: @wash_pink@; border: 1px solid @pink_fill@; }
 
 /* === Screenshot UI ======================================================== */
 
@@ -1091,19 +1091,19 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
   border: 1px solid @line@;
 }
 .screenshot-ui-close-button { color: @ink@; background-color: @panel@; border: 1px solid @edge@; }
-.screenshot-ui-close-button:hover { color: @pink@; border-color: @pink@; }
+.screenshot-ui-close-button:hover { color: @pink@; border-color: @pink_fill@; }
 .screenshot-ui-shot-cast-container { background-color: @wash@; }
 .screenshot-ui-shot-cast-button:hover, .screenshot-ui-shot-cast-button:focus { color: @pink@; background-color: @wash@; }
 .screenshot-ui-shot-cast-button:checked { color: @pink@; background-color: @wash_pink@; }
 .screenshot-ui-window-selector { background-color: @bg@; }
 .screenshot-ui-window-selector-window:hover .screenshot-ui-window-selector-window-border { border-color: @tint_pink@; }
 .screenshot-ui-window-selector-window:checked .screenshot-ui-window-selector-window-border {
-  border-color: @pink@;
+  border-color: @pink_fill@;
   background-color: @wash_pink@;
 }
 .screenshot-ui-window-selector-window:checked .screenshot-ui-window-selector-check {
   color: @on_fill@;
-  background-color: @pink@;
+  background-color: @pink_fill@;
 }
 
 /* === On-screen keyboard =================================================== */
@@ -1111,6 +1111,6 @@ StScrollBar > .vhandle:active, StScrollBar > .hhandle:active { background-color:
 .keyboard-key:focus, .keyboard-key:focus:hover,
 .keyboard-key:active:focus, .keyboard-key.default-key:active:focus {
   color: @pink@;
-  box-shadow: inset 0 0 0 1px @pink@ !important;
+  box-shadow: inset 0 0 0 1px @pink_fill@ !important;
 }
-.keyboard-key.default-key:latched, .keyboard-key:latched, .emoji-panel .keyboard-key:latched { color: @on_fill@; background-color: @pink@; }
+.keyboard-key.default-key:latched, .keyboard-key:latched, .emoji-panel .keyboard-key:latched { color: @on_fill@; background-color: @pink_fill@; }

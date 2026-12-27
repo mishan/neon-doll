@@ -82,8 +82,8 @@ def disabled_fade(p):
 def color_scheme(variant):
     p, _ = colors(variant)
     fg = {
-        "DecorationFocus": p["pink"],
-        "DecorationHover": p["pink"],
+        "DecorationFocus": p["pink-fill"],
+        "DecorationHover": p["pink-fill"],
         "ForegroundActive": p["pink"],
         "ForegroundInactive": p["muted"],
         "ForegroundLink": p["purple"],
@@ -308,7 +308,7 @@ FRAMES = {
 
 def kvantum_svg(variant):
     p, a = colors(variant)
-    pink, ink, muted, dimmest, line_ = (p[k] for k in ("pink", "ink", "muted", "dimmest", "line"))
+    pink, ink, muted, dimmest, line_ = (p[k] for k in ("pink-fill", "ink", "muted", "dimmest", "line"))
     bg, panel, edge = p["bg"], p["panel"], p["edge"]
     wash, press, wash_pink = a["wash"], a["press"], a["wash-pink"]
     clear = (bg, 0)
