@@ -21,6 +21,7 @@ the programs they show; plasma, cosmic and roundcube need docker.
 import glob
 import hashlib
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -183,7 +184,10 @@ def make(name):
                 words |= {"v": v, "V": v.capitalize(), "light": "--light" if v == "light" else "",
                           "dark": "-dark" if v == "dark" else ""}
             command = [w.format(**words) for w in shot.command]
-            subprocess.run([w for w in command if w], cwd=ROOT, check=True)
+            # Programs draw by TERM, which shotbox's terminal passes on from
+            # this one.
+            subprocess.run([w for w in command if w], cwd=ROOT, check=True,
+                           env={**os.environ, "TERM": "xterm-256color"})
         for dest, src in shot.files.items():
             for v in VARIANTS:
                 picture = Image.open(out(v) / src.format(v=v))
