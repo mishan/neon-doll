@@ -34,7 +34,7 @@
   </metadata>
 
   <color name="bg"           value="#0f0d14"/>
-  <color name="panel"        value="#16131d"/>
+  <color name="panel"        value="#1c1826"/>
   <color name="line"         value="#2a2438"/>
   <color name="ink"          value="#ebe6f0"/>
   <color name="muted"        value="#9c93ab"/>
@@ -46,7 +46,7 @@
   <color name="del"          value="#ff7b72"/>
   <color name="wash"         value="#191522"/>
   <color name="wash-strong"  value="#201a2c"/>
-  <color name="grid"         value="#1e1829"/>
+  <color name="grid"         value="#171320"/>
   <color name="press"        value="#29213a"/>
   <color name="select"       value="#57173b"/>
   <color name="wash-pink"    value="#351229"/>

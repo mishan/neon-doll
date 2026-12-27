@@ -5,7 +5,7 @@
     tools/build-glow.py --check    fail if the output is stale
 
 Markdown rendered as a man page: h1 and h2 in capitals like a man page's
-section names, headings purple, links purple over a muted URL, block quotes
+section names, headings muted under an ink title, links purple over a muted URL, block quotes
 behind a muted rule, nothing bold but **strong** (the one exception the site
 makes too).
 
@@ -37,13 +37,13 @@ BASE = {
     "block_quote": {"indent": 1, "indent_token": "│ ", "color": "8"},
     "paragraph": {},
     "list": {"level_indent": 2},
-    "heading": {"block_suffix": "\n", "color": "5"},
-    "h1": {"upper": True},
+    "heading": {"block_suffix": "\n", "color": "8"},
+    "h1": {"upper": True, "color": "15"},
     "h2": {"upper": True},
     "h3": {},
-    "h4": {"color": "8"},
-    "h5": {"color": "8"},
-    "h6": {"color": "8"},
+    "h4": {},
+    "h5": {},
+    "h6": {},
     "text": {},
     "strikethrough": {"crossed_out": True},
     "emph": {"italic": True},

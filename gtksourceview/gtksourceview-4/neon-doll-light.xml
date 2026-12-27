@@ -39,16 +39,16 @@
   <color name="purple"       value="#6a3fd0"/>
   <color name="string"       value="#8a6100"/>
   <color name="add"          value="#1d7630"/>
-  <color name="del"          value="#c4312a"/>
+  <color name="del"          value="#b02418"/>
   <color name="wash"         value="#f0ebf8"/>
   <color name="wash-strong"  value="#eae4f6"/>
-  <color name="grid"         value="#ede7f7"/>
+  <color name="grid"         value="#f0ebf8"/>
   <color name="press"        value="#e3dbf4"/>
   <color name="select"       value="#ecc8de"/>
   <color name="wash-pink"    value="#f2e0ee"/>
   <color name="edge-purple"  value="#cdbeed"/>
-  <color name="add-bg"       value="#e8ebec"/>
-  <color name="del-bg"       value="#f3e6eb"/>
+  <color name="add-bg"       value="#d9efe0"/>
+  <color name="del-bg"       value="#f8e4dc"/>
   <color name="change-bg"    value="#efeae8"/>
 
   <!-- Global -->

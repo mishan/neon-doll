@@ -47,16 +47,16 @@ if &background ==# 'light'
   hi Question guifg=#6a3fd0 guibg=NONE ctermfg=5 ctermbg=NONE gui=NONE cterm=NONE
   hi MoreMsg guifg=#6a3fd0 guibg=NONE ctermfg=5 ctermbg=NONE gui=NONE cterm=NONE
   hi ModeMsg guifg=#5f5670 guibg=NONE ctermfg=8 ctermbg=NONE gui=NONE cterm=NONE
-  hi ErrorMsg guifg=#c4312a guibg=NONE ctermfg=1 ctermbg=NONE gui=NONE cterm=NONE
+  hi ErrorMsg guifg=#b02418 guibg=NONE ctermfg=1 ctermbg=NONE gui=NONE cterm=NONE
   hi WarningMsg guifg=#8a6100 guibg=NONE ctermfg=3 ctermbg=NONE gui=NONE cterm=NONE
   hi Cursor guifg=#f7f4fa guibg=#b80061 ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
   hi lCursor guifg=#f7f4fa guibg=#b80061 ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
-  hi SpellBad guifg=NONE guibg=NONE ctermfg=1 ctermbg=NONE gui=undercurl cterm=underline guisp=#c4312a
+  hi SpellBad guifg=NONE guibg=NONE ctermfg=1 ctermbg=NONE gui=undercurl cterm=underline guisp=#b02418
   hi SpellCap guifg=NONE guibg=NONE ctermfg=3 ctermbg=NONE gui=undercurl cterm=underline guisp=#8a6100
   hi SpellRare guifg=NONE guibg=NONE ctermfg=5 ctermbg=NONE gui=undercurl cterm=underline guisp=#6a3fd0
   hi SpellLocal guifg=NONE guibg=NONE ctermfg=6 ctermbg=NONE gui=undercurl cterm=underline guisp=#5f5670
-  hi DiffAdd guifg=#1d7630 guibg=#e8ebec ctermfg=2 ctermbg=NONE gui=NONE cterm=NONE
-  hi DiffDelete guifg=#c4312a guibg=#f3e6eb ctermfg=1 ctermbg=NONE gui=NONE cterm=NONE
+  hi DiffAdd guifg=#1d7630 guibg=#d9efe0 ctermfg=2 ctermbg=NONE gui=NONE cterm=NONE
+  hi DiffDelete guifg=#b02418 guibg=#f8e4dc ctermfg=1 ctermbg=NONE gui=NONE cterm=NONE
   hi DiffChange guifg=NONE guibg=#efeae8 ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
   hi DiffText guifg=#8a6100 guibg=#efeae8 ctermfg=3 ctermbg=NONE gui=underline cterm=underline
   hi Comment guifg=#5f5670 guibg=NONE ctermfg=8 ctermbg=NONE gui=italic cterm=italic
@@ -76,10 +76,10 @@ if &background ==# 'light'
   hi Delimiter guifg=#1a1522 guibg=NONE ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
   hi Underlined guifg=#6a3fd0 guibg=NONE ctermfg=5 ctermbg=NONE gui=underline cterm=underline
   hi Ignore guifg=#8d84a0 guibg=NONE ctermfg=8 ctermbg=NONE gui=NONE cterm=NONE
-  hi Error guifg=#c4312a guibg=#f3e6eb ctermfg=1 ctermbg=NONE gui=NONE cterm=NONE
+  hi Error guifg=#b02418 guibg=#f8e4dc ctermfg=1 ctermbg=NONE gui=NONE cterm=NONE
   hi Todo guifg=#8a6100 guibg=NONE ctermfg=3 ctermbg=NONE gui=italic cterm=italic
   hi Added guifg=#1d7630 guibg=NONE ctermfg=2 ctermbg=NONE gui=NONE cterm=NONE
-  hi Removed guifg=#c4312a guibg=NONE ctermfg=1 ctermbg=NONE gui=NONE cterm=NONE
+  hi Removed guifg=#b02418 guibg=NONE ctermfg=1 ctermbg=NONE gui=NONE cterm=NONE
   hi Changed guifg=#8a6100 guibg=NONE ctermfg=3 ctermbg=NONE gui=NONE cterm=NONE
 else
   hi Normal guifg=#ebe6f0 guibg=#0f0d14 ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
@@ -97,16 +97,16 @@ else
   hi Folded guifg=#9c93ab guibg=#191522 ctermfg=8 ctermbg=NONE gui=italic cterm=italic
   hi WinSeparator guifg=#2a2438 guibg=NONE ctermfg=0 ctermbg=NONE gui=NONE cterm=NONE
   hi VertSplit guifg=#2a2438 guibg=NONE ctermfg=0 ctermbg=NONE gui=NONE cterm=NONE
-  hi StatusLine guifg=#ebe6f0 guibg=#16131d ctermfg=NONE ctermbg=0 gui=NONE cterm=NONE
+  hi StatusLine guifg=#ebe6f0 guibg=#1c1826 ctermfg=NONE ctermbg=0 gui=NONE cterm=NONE
   hi StatusLineNC guifg=#9c93ab guibg=#0f0d14 ctermfg=8 ctermbg=NONE gui=NONE cterm=NONE
-  hi StatusLineTerm guifg=#ebe6f0 guibg=#16131d ctermfg=NONE ctermbg=0 gui=NONE cterm=NONE
+  hi StatusLineTerm guifg=#ebe6f0 guibg=#1c1826 ctermfg=NONE ctermbg=0 gui=NONE cterm=NONE
   hi StatusLineTermNC guifg=#9c93ab guibg=#0f0d14 ctermfg=8 ctermbg=NONE gui=NONE cterm=NONE
-  hi TabLine guifg=#9c93ab guibg=#16131d ctermfg=8 ctermbg=0 gui=NONE cterm=NONE
+  hi TabLine guifg=#9c93ab guibg=#1c1826 ctermfg=8 ctermbg=0 gui=NONE cterm=NONE
   hi TabLineFill guifg=NONE guibg=#0f0d14 ctermfg=NONE ctermbg=NONE gui=NONE cterm=NONE
   hi TabLineSel guifg=#ff2d95 guibg=#0f0d14 ctermfg=5 ctermbg=NONE gui=NONE cterm=NONE
-  hi Pmenu guifg=#ebe6f0 guibg=#16131d ctermfg=NONE ctermbg=0 gui=NONE cterm=NONE
+  hi Pmenu guifg=#ebe6f0 guibg=#1c1826 ctermfg=NONE ctermbg=0 gui=NONE cterm=NONE
   hi PmenuSel guifg=#ff2d95 guibg=#351229 ctermfg=0 ctermbg=5 gui=NONE cterm=NONE
-  hi PmenuSbar guifg=NONE guibg=#16131d ctermfg=NONE ctermbg=0 gui=NONE cterm=NONE
+  hi PmenuSbar guifg=NONE guibg=#1c1826 ctermfg=NONE ctermbg=0 gui=NONE cterm=NONE
   hi PmenuThumb guifg=NONE guibg=#6f6880 ctermfg=NONE ctermbg=8 gui=NONE cterm=NONE
   hi WildMenu guifg=#ff2d95 guibg=#351229 ctermfg=0 ctermbg=5 gui=NONE cterm=NONE
   hi Visual guifg=NONE guibg=#57173b ctermfg=NONE ctermbg=0 gui=NONE cterm=NONE
@@ -173,7 +173,7 @@ hi! link ToolbarButton TabLine
 
 " The integrated terminal, :terminal, in the Neon Doll palette.
 if &background ==# 'light'
-  let g:terminal_ansi_colors = ['#d6cce2', '#c4312a', '#1d7630', '#8a6100', '#3f5cd0', '#6a3fd0', '#1d6a76', '#3c3649', '#5f5670', '#802627', '#1c4f2a', '#5d430e', '#30408a', '#4a2e8a', '#1c4854', '#1a1522']
+  let g:terminal_ansi_colors = ['#d6cce2', '#b02418', '#1d7630', '#8a6100', '#3f5cd0', '#6a3fd0', '#1d6a76', '#3c3649', '#5f5670', '#741e1c', '#1c4f2a', '#5d430e', '#30408a', '#4a2e8a', '#1c4854', '#1a1522']
 else
   let g:terminal_ansi_colors = ['#2a2438', '#ff7b72', '#7ee787', '#e5c07b', '#8ca3ff', '#b48cff', '#7ed9e7', '#c4bcce', '#9c93ab', '#f7a6a4', '#aae7b1', '#e7cfaa', '#b2bef9', '#cab0f9', '#aadeeb', '#ebe6f0']
 endif

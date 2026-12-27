@@ -5,7 +5,7 @@
    is interactive at rest. */
 
 @define-color bg              #0f0d14;
-@define-color panel           #16131d;
+@define-color panel           #1c1826;
 @define-color line            #2a2438;
 @define-color edge            #6f6880;
 @define-color ink             #ebe6f0;
@@ -16,7 +16,7 @@
 @define-color code-string     #e5c07b;
 @define-color diff-add        #7ee787;
 @define-color diff-del        #ff7b72;
-@define-color grid            rgba(180, 140, 255, 0.09);
+@define-color grid            rgba(180, 140, 255, 0.05);
 @define-color wash            rgba(180, 140, 255, 0.06);
 @define-color wash-strong     rgba(180, 140, 255, 0.10);
 @define-color edge-purple     rgba(180, 140, 255, 0.30);
@@ -31,7 +31,7 @@
 @define-color select-pink     rgba(255, 45, 149, 0.30);
 @define-color press           rgba(180, 140, 255, 0.16);
 @define-color scrim           rgba(15, 13, 20, 0.70);
-@define-color osd-bg          rgba(22, 19, 29, 0.90);
+@define-color osd-bg          rgba(28, 24, 38, 0.90);
 @define-color edge-del        rgba(255, 123, 114, 0.35);
 @define-color string-bg       rgba(229, 192, 123, 0.10);
 @define-color change-bg       rgba(229, 192, 123, 0.10);

@@ -10,7 +10,7 @@ Release Firefox won't install an unsigned add-on from a pref or the command
 line, so the theme goes in as a temporary add-on over Marionette
 (Addon:Install), which Firefox allows with --marionette; the tabs and the
 open address bar or menu are set up from browser chrome, which also needs
--remote-allow-system-access. The system color scheme is forced with
+MOZ_REMOTE_ALLOW_SYSTEM_ACCESS. The system color scheme is forced with
 ui.systemUsesDarkTheme, which is what the theme's dark_theme follows.
 Nothing touches the real profile: it runs in a sealed shotbox session,
 which it starts itself.
@@ -47,6 +47,7 @@ def shotbox(*args):
 env = dict(os.environ)
 env["MOZ_ENABLE_WAYLAND"] = "0"
 env["MOZ_CRASHREPORTER_DISABLE"] = "1"
+env["MOZ_REMOTE_ALLOW_SYSTEM_ACCESS"] = "1"
 
 with socket.socket() as s:
     s.bind(("127.0.0.1", 0))
@@ -101,7 +102,7 @@ if userchrome:
     shutil.copy(ROOT / "firefox" / "userChrome.css", profile / "chrome")
 
 firefox = subprocess.Popen(
-    ["firefox", "--marionette", "-remote-allow-system-access", "-no-remote",
+    ["firefox", "--marionette", "-no-remote",
      "-profile", str(profile), "about:blank"],
     env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
@@ -144,8 +145,9 @@ try:
     m("WebDriver:NewSession", capabilities={})
     m("Addon:Install", path=str(ROOT / "firefox"), temporary=True)
     m("WebDriver:SetWindowRect", x=0, y=0, width=1200, height=760)
-    m("WebDriver:Navigate", url="about:newtab")
     m("Marionette:SetContext", value="chrome")
+    # WebDriver refuses to navigate to a privileged page itself.
+    chrome_js(m, 'openTrustedLinkIn("about:newtab", "current");')
     chrome_js(m, """
         const p = Services.scriptSecurityManager.getSystemPrincipal();
         const titles = ["man neon-doll", "NEON-DOLL(7) - rules", "palette.css"];

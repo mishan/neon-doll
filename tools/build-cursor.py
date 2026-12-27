@@ -475,7 +475,7 @@ def sheet(path):
              ("light #f7f4fa", Image.new("RGB", (band_w, band_h), "#f7f4fa")),
              ("mid grey #808080", Image.new("RGB", (band_w, band_h), "#808080")),
              ("busy photo-like noise, fuchsia included", photo(band_w, band_h))]
-    out = Image.new("RGB", (band_w, len(bands) * (band_h + head)), "#16131d")
+    out = Image.new("RGB", (band_w, len(bands) * (band_h + head)), "#1c1826")
     draw = ImageDraw.Draw(out)
 
     tiles = {(name, n): image(OUT, name, n) for name in names for n in (64, 32)}
@@ -490,7 +490,7 @@ def sheet(path):
             band.paste(tiles[name, 64], (x + 2, y + 6), tiles[name, 64])
             band.paste(tiles[name, 32], (x + 68, y + 38), tiles[name, 32])
             bd.rectangle((x, y + cell_h - 4, x + cell_w - 6, y + cell_h + label_h - 4),
-                         fill="#16131d")
+                         fill="#1c1826")
             bd.text((x + 3, y + cell_h - 3), name, fill="#ebe6f0", font=font)
         out.paste(band, (0, top + head))
     out.save(path, optimize=True)

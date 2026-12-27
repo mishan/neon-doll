@@ -13,7 +13,7 @@
 
 [dark]
 bg      = "#0f0d14"
-panel   = "#16131d"
+panel   = "#1c1826"   # as far from bg as in light; the site's is nearer
 line    = "#2a2438"
 edge    = "#6f6880"   # a control's edge, e.g. a text field: 3:1 on bg and panel
 ink     = "#ebe6f0"
@@ -30,7 +30,7 @@ diff-del    = "#ff7b72"
 # Shell blend these live; themes that only take solid colors get them
 # flattened onto bg.
 [dark.tints]
-grid        = ["purple", 0.09]
+grid        = ["purple", 0.05]   # fainter than a panel, in both variants
 wash        = ["purple", 0.06]
 wash-strong = ["purple", 0.10]
 edge-purple = ["purple", 0.30]
@@ -74,10 +74,10 @@ purple  = "#6a3fd0"   # 5.4:1 on panel
 
 code-string = "#8a6100"
 diff-add    = "#1d7630"
-diff-del    = "#c4312a"
+diff-del    = "#b02418"
 
 [light.tints]
-grid        = ["purple", 0.07]
+grid        = ["purple", 0.05]
 wash        = ["purple", 0.05]
 wash-strong = ["purple", 0.09]
 edge-purple = ["purple", 0.30]
@@ -87,9 +87,10 @@ rule        = ["muted", 0.25]
 edge-muted  = ["muted", 0.40]
 wash-pink   = ["pink", 0.08]
 ul-pink     = ["pink", 0.35]
-# 7%, not 10%: at 10% the row's own text drops to 4.3:1.
-diff-add-bg = ["diff-add", 0.07]
-diff-del-bg = ["diff-del", 0.07]
+# Not diff-add and diff-del themselves: over the lavender page the green goes
+# gray, and the red lands on wash-pink, a selected row.
+diff-add-bg = ["#2fd04a", 0.15]
+diff-del-bg = ["#ff8a30", 0.15]
 select-pink = ["pink", 0.18]
 press       = ["purple", 0.14]
 scrim       = ["ink", 0.35]
@@ -97,7 +98,7 @@ osd-bg      = ["panel", 0.92]
 edge-del    = ["diff-del", 0.40]
 string-bg   = ["code-string", 0.10]
 change-bg       = ["code-string", 0.07]
-diff-add-refine = ["diff-add", 0.20]
-diff-del-refine = ["diff-del", 0.20]
+diff-add-refine = ["#2fd04a", 0.30]
+diff-del-refine = ["#ff8a30", 0.30]
 
 [light.flat]

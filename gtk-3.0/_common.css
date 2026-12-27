@@ -227,9 +227,11 @@ notebook > header.left tabs tab:not(#_), notebook > header.right tabs tab:not(#_
    pointer resting on something is a position too, so it goes pink, exactly
    as a link does on the site. */
 
+/* Tints here are mixed onto the panel, so the graph paper doesn't run
+   behind a label. */
 button:not(#_) {
   color: @ink;
-  background-color: @wash;
+  background-color: mix(@panel, @purple, 0.06);
   background-image: none;
   border-color: @edge;
   outline-offset: -1px;   /* the keyboard focus ring lands on the edge */
@@ -249,15 +251,16 @@ spinbutton:not(.vertical) button:dir(rtl):not(#_) { border-style: none solid non
 
 button:hover:not(#_), button:hover:backdrop:not(#_) {
   color: @pink;
-  background-color: @wash;
   border-color: @pink;
 }
 button.flat:hover:not(#_), headerbar button:hover:not(#_), .titlebar button:hover:not(#_),
 toolbar button:hover:not(#_), actionbar button:hover:not(#_), notebook tab button:hover:not(#_),
 button.titlebutton:hover:not(#_), button.sidebar-button:hover:not(#_),
 popover.background button.flat:hover:not(#_), infobar button.close:hover:not(#_) {
+  background-color: @wash;
   border-color: transparent;
 }
+spinbutton button:hover:not(#_) { background-color: @wash; }
 spinbutton:not(.vertical) button:hover:not(#_) { border-color: @line; }
 scrollbar button:hover:not(#_) { background-color: transparent; }
 button.titlebutton.close:hover:not(#_) { background-color: @wash-pink; }
@@ -270,8 +273,13 @@ button:checked:not(#_), button:checked:backdrop:not(#_),
 headerbar button.toggle:checked:not(#_), .linked > button:checked:not(#_),
 stackswitcher button:checked:not(#_), .stack-switcher > button:checked:not(#_) {
   color: @pink;
-  background-color: @wash-pink;
+  background-color: mix(@panel, @pink, 0.08);
   background-image: none;
+}
+button:checked:not(.flat):not(#_) { border-color: @pink; }
+headerbar button:checked:not(.flat):not(#_), .titlebar button:checked:not(.flat):not(#_),
+toolbar button:checked:not(.flat):not(#_), actionbar button:checked:not(.flat):not(#_) {
+  border-color: transparent;
 }
 
 button:disabled:not(#_), button:disabled:backdrop:not(#_) {
@@ -286,13 +294,13 @@ button:disabled:not(.flat):not(#_) { border-color: @line; }
 button.suggested-action:not(#_), button.suggested-action:checked:not(#_),
 button.suggested-action:backdrop:not(#_) {
   color: @purple;
-  background-color: @wash;
+  background-color: mix(@panel, @purple, 0.06);
   background-image: none;
   border-color: @purple;
 }
 button.suggested-action:hover:not(#_), button.suggested-action:focus:hover:not(#_) {
   color: @pink;
-  background-color: @wash-pink;
+  background-color: mix(@panel, @pink, 0.08);
   border-color: @pink;
 }
 button.suggested-action:active:not(#_) { background-color: @press; }
@@ -301,13 +309,13 @@ button.suggested-action.flat:not(#_) { border-color: transparent; background-col
 button.destructive-action:not(#_), button.destructive-action:checked:not(#_),
 button.destructive-action:backdrop:not(#_) {
   color: @diff-del;
-  background-color: @diff-del-bg;
+  background-color: mix(@panel, @diff-del, 0.10);
   background-image: none;
   border-color: @diff-del;
 }
 button.destructive-action:hover:not(#_), button.destructive-action:active:not(#_) {
   color: @diff-del;
-  background-color: @diff-del-bg;
+  background-color: mix(@panel, @diff-del, 0.10);
   border-color: @diff-del;
 }
 button.destructive-action.flat:not(#_) { border-color: transparent; background-color: transparent; }

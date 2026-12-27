@@ -267,7 +267,7 @@ def write(path, text):
 FLOORS = [(fg, bg, 4.5) for fg in ("ink", "muted", "pink", "purple", "string", "add", "del")
           for bg in ("bg", "panel")]
 FLOORS += [("edge", "bg", 3), ("edge", "panel", 3), ("ink", "select", 4.5),
-           ("pink", "wash-pink-panel", 4.5)]
+           ("pink", "wash-pink-panel", 4.5), ("add", "add-bg", 4.5), ("del", "del-bg", 4.5)]
 
 
 def below_floor():
@@ -279,6 +279,8 @@ def below_floor():
             r = contrast(p[fg], p[bg])
             if r < floor:
                 yield "%s: %s on %s is %.2f:1, under %g:1" % (v, fg, bg, r, floor)
+        if contrast(p["grid"], p["bg"]) >= contrast(p["panel"], p["bg"]):
+            yield "%s: the graph paper stands out more than a panel" % v
 
 
 def outputs():
