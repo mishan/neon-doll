@@ -11,10 +11,10 @@ Settings → Appearance exports and imports, and what
 
 applies. A builder holds a few seed colors, and COSMIC derives every surface
 and state from them, so this sets the seeds: the page, the panel as the
-container, ink as the text tint, a plum grey as the control tint, and purple
-as the accent, which COSMIC spends on everything you can touch, focus
-included. Fuchsia has one place to go: the window hint, the outline on the
-focused window, which is where you are. Corners are square, and nothing is
+container, ink as the text tint, a plum grey as the control tint, and fuchsia
+as the accent, as in GTK: COSMIC has only the one, and most of what it paints
+with it is where you are, the selection, focus and checked state. Fuchsia is
+the window hint too, the outline on the focused window. Corners are square, and nothing is
 frosted.
 
 cosmic/terminal/ holds COSMIC Terminal's schemes, the Tilix colors entry for
@@ -118,7 +118,7 @@ def theme(variant):
     primary_container_bg: Some({c(p["panel"])}),
     secondary_container_bg: None,
     text_tint: Some({c(p["ink"])}),
-    accent: Some({c(p["purple"])}),
+    accent: Some({c(p["pink"])}),
     success: Some({c(p["diff-add"])}),
     warning: Some({c(p["code-string"])}),
     destructive: Some({c(p["diff-del"])}),

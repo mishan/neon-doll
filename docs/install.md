@@ -128,14 +128,14 @@ Part `cosmic`, into `~/.config/neon-doll/cosmic/`.
 `cosmic-settings appearance import ~/.config/neon-doll/cosmic/Neon-Doll-Dark.ron`,
 then the same with `-Light`; each lands in its own mode, and COSMIC switches
 between them as it does its own. Or Settings → Desktop → Appearance → Import.
-The page, the panel as containers, ink as the text tint, purple as the accent,
-fuchsia on the focused window's outline, square corners, nothing frosted;
+The page, the panel as containers, ink as the text tint, fuchsia as the accent
+and on the focused window's outline, square corners, nothing frosted;
 COSMIC derives the rest. Leave *Apply this theme to GNOME apps* off: it
 replaces `~/.config/gtk-4.0/gtk.css` with COSMIC's own.
 
 COSMIC themes are a handful of seed colors that COSMIC derives every surface
-and state from, so purple, the accent, is also the focus ring and the
-selection, and fuchsia marks only the focused window. Fonts are COSMIC's own
+and state from, so its links and the focused window's header buttons take the
+accent too, and are fuchsia rather than purple. Fonts are COSMIC's own
 setting, not the theme's, and the desktop has no graph paper unless you set
 one as the wallpaper. Tested only in a nested COSMIC 1.8
 (`tools/cosmic-shoot.sh`), where COSMIC Terminal started on its dark scheme in

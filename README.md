@@ -15,7 +15,7 @@ glow, Claude Code and `whiptail`, plus the COSMIC desktop and its terminal, KDE 
 light, except the cursor: GNOME has one cursor setting, so there is one cursor
 theme, drawn to stand out on both.
 
-![GNOME Shell overview, dark](screenshots/shell-overview-dark.png)
+![GTK 4 widgets, dark](screenshots/gtk4-dark.png)
 
 ## Install
 
@@ -61,7 +61,7 @@ goes, how to turn it on, and what it can't reach.
 |---|---|---|
 | Calendar | ![GNOME Shell calendar, dark](screenshots/shell-calendar-dark.png) | ![GNOME Shell calendar, light](screenshots/shell-calendar-light.png) |
 | Quick settings | ![GNOME Shell quick settings, dark](screenshots/shell-quick-settings-dark.png) | ![GNOME Shell quick settings, light](screenshots/shell-quick-settings-light.png) |
-| GTK 4 / libadwaita | ![GTK 4 / libadwaita, dark](screenshots/gtk4-dark.png) | ![GTK 4 / libadwaita, light](screenshots/gtk4-light.png) |
+| Overview | ![GNOME Shell overview, dark](screenshots/shell-overview-dark.png) | ![GNOME Shell overview, light](screenshots/shell-overview-light.png) |
 | VS Code | ![VS Code, dark](screenshots/vscode-dark.png) | ![VS Code, light](screenshots/vscode-light.png) |
 | COSMIC, with Files and Terminal | ![COSMIC, with Files and Terminal, dark](screenshots/cosmic-desktop-dark.png) | ![COSMIC, with Files and Terminal, light](screenshots/cosmic-desktop-light.png) |
 | KDE Plasma, with Dolphin and Konsole | ![KDE Plasma, with Dolphin and Konsole, dark](screenshots/plasma-desktop-dark.png) | ![KDE Plasma, with Dolphin and Konsole, light](screenshots/plasma-desktop-light.png) |
@@ -79,7 +79,7 @@ Every other app, in both variants, and the cursors are in the
 | The rail | A selected row carries a fuchsia bar on its left; a sidebar row gets the rail and fuchsia text. The current tab gets it across the top. |
 | Page and panel | Windows are the page, with a 24px graph paper where the window shows through. Header bars, sidebars, cards, popovers and menus are panels with a 1px edge. That is the only box there is. |
 | Mono chrome, sans prose | Header bars, buttons, menus, tabs, headings and text fields are mono; row titles, dialog bodies and documents keep sans. Weight 400 throughout. |
-| No radii, shadows or motion | Radios and avatars stay round, since round is how a radio differs from a check. Windows get a 1px outline instead of a shadow. |
+| No radii, shadows or motion | Radios and avatars stay round, since round is how a radio differs from a check. Windows get a 1px outline instead of a shadow, fuchsia on the focused one. |
 | Contrast floors | Text you need to read clears 4.5:1 on the page and on panels; the edge of a field, button or switch clears 3:1. `tools/build.sh --check` fails on a color below either. Line numbers are the one exception. |
 | Redundant cues | A switch shows `\|` when on and `□` when off as well as its color; diff lines keep their `+`/`-` along with color and tint. |
 

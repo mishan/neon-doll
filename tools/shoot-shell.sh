@@ -48,8 +48,8 @@ ln -s "$repo"/gtksourceview/neon-doll-*.xml "$tmp/home/.local/share/gtksourcevie
 
 # Graph paper instead of the stock wallpaper: the page color and its 24px grid.
 case $variant in
-  dark)  page='#0f0d14'; grid='rgba(180,140,255,0.09)' ;;
-  light) page='#f7f4fa'; grid='rgba(106,63,208,0.07)' ;;
+  dark)  page='#0f0d14'; grid='rgba(180,140,255,0.05)' ;;
+  light) page='#f7f4fa'; grid='rgba(106,63,208,0.05)' ;;
 esac
 # Rendered at screen size: the shell stretches a small tile rather than
 # repeating it.
@@ -132,10 +132,23 @@ async function scene(name, fn) {
     }
 }
 
+// Headless there's no keyboard, and without one no window gets the focus.
+const keyboard = global.stage.get_context().get_backend().get_default_seat()
+    .create_virtual_device(Clutter.InputDeviceType.KEYBOARD_DEVICE);
+
 async function run() {
+    // It joins the seat with its first key.
+    keyboard.notify_keyval(Clutter.get_current_event_time() * 1000, Clutter.KEY_Shift_L, Clutter.KeyState.PRESSED);
+    keyboard.notify_keyval(Clutter.get_current_event_time() * 1000, Clutter.KEY_Shift_L, Clutter.KeyState.RELEASED);
     await wait(4000);
     Main.overview.hide();
     await wait(1500);
+    // GTK draws a window as unfocused only once it has had the focus and
+    // lost it. In stacking order, so the front one keeps it.
+    for (const actor of global.get_window_actors()) {
+        actor.meta_window.activate(global.get_current_time());
+        await wait(300);
+    }
 
     await scene('panel', async () => {
         probe('#panel', Main.panel);

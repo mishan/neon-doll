@@ -61,7 +61,7 @@
     primary_container_bg: Some("#1C1826FF"),
     secondary_container_bg: None,
     text_tint: Some("#EBE6F0FF"),
-    accent: Some("#B48CFFFF"),
+    accent: Some("#FF2D95FF"),
     success: Some("#7EE787FF"),
     warning: Some("#E5C07BFF"),
     destructive: Some("#FF7B72FF"),
